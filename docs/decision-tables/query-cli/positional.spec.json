@@ -1,0 +1,22 @@
+{
+  "name": "positional",
+  "assumes": [
+    "one token after the tool's name that does not start with '-' and is not a flag's value",
+    "schematic_flag is the flag of the argument the tool takes first: --schematic, or a board tool's --board"
+  ],
+  "dimensions": {
+    "position": [
+      "first",
+      "later"
+    ],
+    "tool_schematic": [
+      "takes_schematic",
+      "takes_board",
+      "no_schematic"
+    ],
+    "schematic_flag": [
+      "absent",
+      "present"
+    ]
+  }
+}

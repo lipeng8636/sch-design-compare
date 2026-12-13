@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+/bin/
+/release/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+.claude/settings.local.json
+*.swp
+*.swo
+opencode.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.xsd
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Telemetry
+telemetry.jsonl
+telemetry-*.zip
+
+# Private files and plans
+private/
+.plans/
+plans/
+tmp/
+
+# Playwright artifacts
+.playwright*

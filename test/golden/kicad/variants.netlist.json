@@ -1,0 +1,1878 @@
+{
+  "universalNetlistSchemaVersion": 4,
+  "metadata": {
+    "generatedAt": "2026-11-21T21:40:46.668Z",
+    "netlistHash": "sha256:9c8adc5c27484f55f17f9152cba37757b8275a6004324894683e0141f4ea07fb",
+    "origin": {
+      "type": "vendor",
+      "source": {
+        "vendor": "KiCad",
+        "fileType": ".kicad_pro"
+      }
+    }
+  },
+  "nets": {
+    "/CLOCK-RB6": {
+      "P2": [
+        "27"
+      ],
+      "P3": [
+        "39"
+      ],
+      "R13": [
+        "2"
+      ],
+      "U1": [
+        "6"
+      ],
+      "U5": [
+        "12"
+      ],
+      "U6": [
+        "6"
+      ]
+    },
+    "/DATA-RB7": {
+      "P2": [
+        "28"
+      ],
+      "P3": [
+        "40"
+      ],
+      "R12": [
+        "2"
+      ],
+      "U1": [
+        "5"
+      ],
+      "U2": [
+        "12"
+      ],
+      "U5": [
+        "13"
+      ],
+      "U6": [
+        "7"
+      ]
+    },
+    "/PC-CLOCK-OUT": {
+      "J1": [
+        "7"
+      ],
+      "R5": [
+        "1"
+      ],
+      "R6": [
+        "1"
+      ]
+    },
+    "/PC-DATA-IN": {
+      "J1": [
+        "8"
+      ],
+      "U2": [
+        "11"
+      ]
+    },
+    "/PC-DATA-OUT": {
+      "J1": [
+        "4"
+      ],
+      "R3": [
+        "1"
+      ],
+      "R4": [
+        "1"
+      ]
+    },
+    "/VPP_ON": {
+      "J1": [
+        "3"
+      ],
+      "R1": [
+        "1"
+      ],
+      "R2": [
+        "1"
+      ]
+    },
+    "/VPP{slash}MCLR": {
+      "P2": [
+        "1"
+      ],
+      "P3": [
+        "1"
+      ],
+      "R18": [
+        "2"
+      ],
+      "U5": [
+        "4"
+      ],
+      "U6": [
+        "4"
+      ]
+    },
+    "/pic_sockets/VCC_PIC": {
+      "C6": [
+        "1"
+      ],
+      "C7": [
+        "1"
+      ],
+      "JP1": [
+        "2"
+      ],
+      "P2": [
+        "20"
+      ],
+      "P3": [
+        "11",
+        "32"
+      ],
+      "Q3": [
+        "1"
+      ],
+      "R21": [
+        "2"
+      ],
+      "U1": [
+        "8"
+      ],
+      "U5": [
+        "14"
+      ],
+      "U6": [
+        "1"
+      ]
+    },
+    "GND": {
+      "C1": [
+        "2"
+      ],
+      "C2": [
+        "2"
+      ],
+      "C3": [
+        "2"
+      ],
+      "C4": [
+        "2"
+      ],
+      "C5": [
+        "2"
+      ],
+      "C6": [
+        "2"
+      ],
+      "C7": [
+        "2"
+      ],
+      "D12": [
+        "1"
+      ],
+      "D3": [
+        "2"
+      ],
+      "D5": [
+        "2"
+      ],
+      "D7": [
+        "2"
+      ],
+      "D8": [
+        "1"
+      ],
+      "D9": [
+        "1"
+      ],
+      "J1": [
+        "5"
+      ],
+      "P1": [
+        "1"
+      ],
+      "P2": [
+        "19",
+        "8"
+      ],
+      "P3": [
+        "12",
+        "31",
+        "8"
+      ],
+      "Q1": [
+        "3"
+      ],
+      "R15": [
+        "2"
+      ],
+      "R17": [
+        "2"
+      ],
+      "R2": [
+        "2"
+      ],
+      "R4": [
+        "2"
+      ],
+      "R6": [
+        "2"
+      ],
+      "U1": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "U2": [
+        "1",
+        "10",
+        "13",
+        "4",
+        "7"
+      ],
+      "U3": [
+        "2"
+      ],
+      "U4": [
+        "6",
+        "7"
+      ],
+      "U5": [
+        "5"
+      ],
+      "U6": [
+        "8"
+      ]
+    },
+    "Net-(C5-Pad1)": {
+      "C5": [
+        "1"
+      ],
+      "R10": [
+        "2"
+      ]
+    },
+    "Net-(D1-A)": {
+      "D1": [
+        "2"
+      ],
+      "P1": [
+        "2"
+      ]
+    },
+    "Net-(D1-K)": {
+      "C2": [
+        "1"
+      ],
+      "D1": [
+        "1"
+      ],
+      "U3": [
+        "1"
+      ]
+    },
+    "Net-(D2-A)": {
+      "D2": [
+        "2"
+      ],
+      "D3": [
+        "1"
+      ],
+      "R1": [
+        "2"
+      ],
+      "U2": [
+        "2"
+      ]
+    },
+    "Net-(D4-A)": {
+      "D4": [
+        "2"
+      ],
+      "D5": [
+        "1"
+      ],
+      "R3": [
+        "2"
+      ],
+      "U2": [
+        "5"
+      ]
+    },
+    "Net-(D6-A)": {
+      "D6": [
+        "2"
+      ],
+      "D7": [
+        "1"
+      ],
+      "R5": [
+        "2"
+      ],
+      "U2": [
+        "9"
+      ]
+    },
+    "Net-(D8-A)": {
+      "D8": [
+        "2"
+      ],
+      "R9": [
+        "2"
+      ]
+    },
+    "Net-(D9-A)": {
+      "D9": [
+        "2"
+      ],
+      "R14": [
+        "2"
+      ]
+    },
+    "Net-(D10-A)": {
+      "D10": [
+        "2"
+      ],
+      "L1": [
+        "1"
+      ],
+      "U4": [
+        "8"
+      ]
+    },
+    "Net-(D11-A)": {
+      "D11": [
+        "2"
+      ],
+      "R19": [
+        "1"
+      ]
+    },
+    "Net-(D11-K)": {
+      "D11": [
+        "1"
+      ],
+      "Q1": [
+        "1"
+      ],
+      "R11": [
+        "1"
+      ]
+    },
+    "Net-(D12-A)": {
+      "D12": [
+        "2"
+      ],
+      "R21": [
+        "1"
+      ]
+    },
+    "Net-(Q1-B)": {
+      "Q1": [
+        "2"
+      ],
+      "R8": [
+        "2"
+      ]
+    },
+    "Net-(Q2-B)": {
+      "C9": [
+        "2"
+      ],
+      "Q2": [
+        "2"
+      ],
+      "R11": [
+        "2"
+      ],
+      "R7": [
+        "2"
+      ]
+    },
+    "Net-(Q2-C)": {
+      "Q2": [
+        "1"
+      ],
+      "R17": [
+        "1"
+      ],
+      "R18": [
+        "1"
+      ],
+      "R9": [
+        "1"
+      ]
+    },
+    "Net-(Q3-B)": {
+      "Q3": [
+        "2"
+      ],
+      "R19": [
+        "2"
+      ],
+      "R20": [
+        "2"
+      ]
+    },
+    "Net-(R8-Pad1)": {
+      "R8": [
+        "1"
+      ],
+      "U2": [
+        "3"
+      ]
+    },
+    "Net-(R12-Pad1)": {
+      "R12": [
+        "1"
+      ],
+      "U2": [
+        "6"
+      ]
+    },
+    "Net-(R13-Pad1)": {
+      "R13": [
+        "1"
+      ],
+      "U2": [
+        "8"
+      ]
+    },
+    "Net-(R15-Pad1)": {
+      "R15": [
+        "1"
+      ],
+      "RV1": [
+        "1"
+      ]
+    },
+    "Net-(R16-Pad1)": {
+      "R16": [
+        "1"
+      ],
+      "RV1": [
+        "3"
+      ]
+    },
+    "Net-(U4-FB+)": {
+      "RV1": [
+        "2"
+      ],
+      "U4": [
+        "2"
+      ]
+    },
+    "Net-(U4-Vc)": {
+      "C4": [
+        "1"
+      ],
+      "R10": [
+        "1"
+      ],
+      "U4": [
+        "1"
+      ]
+    },
+    "VCC": {
+      "C1": [
+        "1"
+      ],
+      "D2": [
+        "1"
+      ],
+      "D4": [
+        "1"
+      ],
+      "D6": [
+        "1"
+      ],
+      "JP1": [
+        "1"
+      ],
+      "L1": [
+        "2"
+      ],
+      "Q3": [
+        "3"
+      ],
+      "R14": [
+        "1"
+      ],
+      "R20": [
+        "1"
+      ],
+      "U2": [
+        "14"
+      ],
+      "U3": [
+        "3"
+      ],
+      "U4": [
+        "5"
+      ]
+    },
+    "VPP": {
+      "C3": [
+        "1"
+      ],
+      "C9": [
+        "1"
+      ],
+      "D10": [
+        "1"
+      ],
+      "Q2": [
+        "3"
+      ],
+      "R16": [
+        "2"
+      ],
+      "R7": [
+        "1"
+      ]
+    }
+  },
+  "components": {
+    "C1": {
+      "pins": {
+        "1": {
+          "net": "VCC",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "100µF"
+    },
+    "C2": {
+      "pins": {
+        "1": {
+          "net": "Net-(D1-K)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "220uF"
+    },
+    "C3": {
+      "pins": {
+        "1": {
+          "net": "VPP",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "22uF/25V"
+    },
+    "C4": {
+      "pins": {
+        "1": {
+          "net": "Net-(U4-Vc)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "0"
+    },
+    "C5": {
+      "pins": {
+        "1": {
+          "net": "Net-(C5-Pad1)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "10nF"
+    },
+    "C9": {
+      "pins": {
+        "1": {
+          "net": "VPP",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(Q2-B)",
+          "type": "passive"
+        }
+      },
+      "value": "220nF"
+    },
+    "D1": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "Net-(D1-K)",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D1-A)",
+          "type": "passive"
+        }
+      },
+      "value": "1N4004"
+    },
+    "D2": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "VCC",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D2-A)",
+          "type": "passive"
+        }
+      },
+      "value": "BAT43"
+    },
+    "D3": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "Net-(D2-A)",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "BAT43"
+    },
+    "D4": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "VCC",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D4-A)",
+          "type": "passive"
+        }
+      },
+      "value": "BAT43"
+    },
+    "D5": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "Net-(D4-A)",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "BAT43"
+    },
+    "D6": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "VCC",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D6-A)",
+          "type": "passive"
+        }
+      },
+      "value": "BAT43"
+    },
+    "D7": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "Net-(D6-A)",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "BAT43"
+    },
+    "D8": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D8-A)",
+          "type": "passive"
+        }
+      },
+      "value": "RED-LED"
+    },
+    "D9": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D9-A)",
+          "type": "passive"
+        }
+      },
+      "value": "GREEN-LED"
+    },
+    "D10": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "VPP",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D10-A)",
+          "type": "passive"
+        }
+      },
+      "value": "SCHOTTKY"
+    },
+    "D11": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "Net-(D11-K)",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D11-A)",
+          "type": "passive"
+        }
+      },
+      "value": "BAT43"
+    },
+    "D12": {
+      "pins": {
+        "1": {
+          "name": "K",
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "Net-(D12-A)",
+          "type": "passive"
+        }
+      },
+      "value": "YELLOW-LED"
+    },
+    "J1": {
+      "pins": {
+        "1": {
+          "net": "",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "/VPP_ON",
+          "type": "passive"
+        },
+        "4": {
+          "net": "/PC-DATA-OUT",
+          "type": "passive"
+        },
+        "5": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "6": {
+          "name": "P6",
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "name": "P7",
+          "net": "/PC-CLOCK-OUT",
+          "type": "passive"
+        },
+        "8": {
+          "name": "P8",
+          "net": "/PC-DATA-IN",
+          "type": "passive"
+        },
+        "9": {
+          "name": "P9",
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "value": "DB9-FEMAL"
+    },
+    "JP1": {
+      "pins": {
+        "1": {
+          "net": "VCC",
+          "type": "passive"
+        },
+        "2": {
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        }
+      },
+      "value": "JUMPER"
+    },
+    "L1": {
+      "pins": {
+        "1": {
+          "net": "Net-(D10-A)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "VCC",
+          "type": "passive"
+        }
+      },
+      "value": "22uH"
+    },
+    "P1": {
+      "pins": {
+        "1": {
+          "name": "P1",
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "name": "PM",
+          "net": "Net-(D1-A)",
+          "type": "passive"
+        }
+      },
+      "value": "CONN_2"
+    },
+    "P101": {
+      "pins": {},
+      "value": "CONN_1"
+    },
+    "P102": {
+      "pins": {},
+      "value": "CONN_1"
+    },
+    "P103": {
+      "pins": {},
+      "value": "CONN_1"
+    },
+    "P104": {
+      "pins": {},
+      "value": "CONN_1"
+    },
+    "P105": {
+      "pins": {},
+      "value": "CONN_1"
+    },
+    "P106": {
+      "pins": {},
+      "value": "CONN_1"
+    },
+    "Q1": {
+      "pins": {
+        "1": {
+          "name": "C",
+          "net": "Net-(D11-K)",
+          "type": "passive"
+        },
+        "2": {
+          "name": "B",
+          "net": "Net-(Q1-B)",
+          "type": "input"
+        },
+        "3": {
+          "name": "E",
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "BC237"
+    },
+    "Q2": {
+      "pins": {
+        "1": {
+          "name": "C",
+          "net": "Net-(Q2-C)",
+          "type": "passive"
+        },
+        "2": {
+          "name": "B",
+          "net": "Net-(Q2-B)",
+          "type": "input"
+        },
+        "3": {
+          "name": "E",
+          "net": "VPP",
+          "type": "passive"
+        }
+      },
+      "value": "BC307"
+    },
+    "Q3": {
+      "pins": {
+        "1": {
+          "name": "C",
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        },
+        "2": {
+          "name": "B",
+          "net": "Net-(Q3-B)",
+          "type": "input"
+        },
+        "3": {
+          "name": "E",
+          "net": "VCC",
+          "type": "passive"
+        }
+      },
+      "value": "BC307"
+    },
+    "R1": {
+      "pins": {
+        "1": {
+          "net": "/VPP_ON",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(D2-A)",
+          "type": "passive"
+        }
+      },
+      "value": "10K"
+    },
+    "R2": {
+      "pins": {
+        "1": {
+          "net": "/VPP_ON",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "10K"
+    },
+    "R3": {
+      "pins": {
+        "1": {
+          "net": "/PC-DATA-OUT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(D4-A)",
+          "type": "passive"
+        }
+      },
+      "value": "10K"
+    },
+    "R4": {
+      "pins": {
+        "1": {
+          "net": "/PC-DATA-OUT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "10K"
+    },
+    "R5": {
+      "pins": {
+        "1": {
+          "net": "/PC-CLOCK-OUT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(D6-A)",
+          "type": "passive"
+        }
+      },
+      "value": "10K"
+    },
+    "R6": {
+      "pins": {
+        "1": {
+          "net": "/PC-CLOCK-OUT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "10K"
+    },
+    "R7": {
+      "pins": {
+        "1": {
+          "net": "VPP",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(Q2-B)",
+          "type": "passive"
+        }
+      },
+      "value": "10K"
+    },
+    "R8": {
+      "pins": {
+        "1": {
+          "net": "Net-(R8-Pad1)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(Q1-B)",
+          "type": "passive"
+        }
+      },
+      "value": "1K"
+    },
+    "R9": {
+      "pins": {
+        "1": {
+          "net": "Net-(Q2-C)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(D8-A)",
+          "type": "passive"
+        }
+      },
+      "value": "2.2K"
+    },
+    "R10": {
+      "pins": {
+        "1": {
+          "net": "Net-(U4-Vc)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(C5-Pad1)",
+          "type": "passive"
+        }
+      },
+      "value": "5,1K"
+    },
+    "R11": {
+      "pins": {
+        "1": {
+          "net": "Net-(D11-K)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(Q2-B)",
+          "type": "passive"
+        }
+      },
+      "value": "22K"
+    },
+    "R12": {
+      "pins": {
+        "1": {
+          "net": "Net-(R12-Pad1)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "/DATA-RB7",
+          "type": "passive"
+        }
+      },
+      "value": "2k"
+    },
+    "R13": {
+      "pins": {
+        "1": {
+          "net": "Net-(R13-Pad1)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "/CLOCK-RB6",
+          "type": "passive"
+        }
+      },
+      "value": "4k"
+    },
+    "R14": {
+      "pins": {
+        "1": {
+          "net": "VCC",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(D9-A)",
+          "type": "passive"
+        }
+      },
+      "value": "470"
+    },
+    "R15": {
+      "pins": {
+        "1": {
+          "net": "Net-(R15-Pad1)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "6.2K"
+    },
+    "R16": {
+      "pins": {
+        "1": {
+          "net": "Net-(R16-Pad1)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "VPP",
+          "type": "passive"
+        }
+      },
+      "value": "62K"
+    },
+    "R17": {
+      "pins": {
+        "1": {
+          "net": "Net-(Q2-C)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "22K"
+    },
+    "R18": {
+      "pins": {
+        "1": {
+          "net": "Net-(Q2-C)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "/VPP{slash}MCLR",
+          "type": "passive"
+        }
+      },
+      "value": "220"
+    },
+    "R19": {
+      "pins": {
+        "1": {
+          "net": "Net-(D11-A)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(Q3-B)",
+          "type": "passive"
+        }
+      },
+      "value": "2.2K"
+    },
+    "R20": {
+      "pins": {
+        "1": {
+          "net": "VCC",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(Q3-B)",
+          "type": "passive"
+        }
+      },
+      "value": "2.2K"
+    },
+    "R21": {
+      "pins": {
+        "1": {
+          "net": "Net-(D12-A)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        }
+      },
+      "value": "470"
+    },
+    "RV1": {
+      "pins": {
+        "1": {
+          "net": "Net-(R15-Pad1)",
+          "type": "passive"
+        },
+        "2": {
+          "net": "Net-(U4-FB+)",
+          "type": "passive"
+        },
+        "3": {
+          "net": "Net-(R16-Pad1)",
+          "type": "passive"
+        }
+      },
+      "value": "1K"
+    },
+    "U2": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "input"
+        },
+        "2": {
+          "net": "Net-(D2-A)",
+          "type": "input"
+        },
+        "3": {
+          "net": "Net-(R8-Pad1)",
+          "type": "tristate"
+        },
+        "4": {
+          "net": "GND",
+          "type": "input"
+        },
+        "5": {
+          "net": "Net-(D4-A)",
+          "type": "input"
+        },
+        "6": {
+          "net": "Net-(R12-Pad1)",
+          "type": "tristate"
+        },
+        "7": {
+          "name": "GND",
+          "net": "GND",
+          "type": "power_in"
+        },
+        "8": {
+          "net": "Net-(R13-Pad1)",
+          "type": "tristate"
+        },
+        "9": {
+          "net": "Net-(D6-A)",
+          "type": "input"
+        },
+        "10": {
+          "net": "GND",
+          "type": "input"
+        },
+        "11": {
+          "net": "/PC-DATA-IN",
+          "type": "tristate"
+        },
+        "12": {
+          "net": "/DATA-RB7",
+          "type": "input"
+        },
+        "13": {
+          "net": "GND",
+          "type": "input"
+        },
+        "14": {
+          "name": "VCC",
+          "net": "VCC",
+          "type": "power_in"
+        }
+      },
+      "value": "74HC125"
+    },
+    "U3": {
+      "pins": {
+        "1": {
+          "name": "VI",
+          "net": "Net-(D1-K)",
+          "type": "input"
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "type": "input"
+        },
+        "3": {
+          "name": "VO",
+          "net": "VCC",
+          "type": "power_out"
+        }
+      },
+      "value": "7805"
+    },
+    "U4": {
+      "pins": {
+        "1": {
+          "name": "Vc",
+          "net": "Net-(U4-Vc)",
+          "type": "input"
+        },
+        "2": {
+          "name": "FB+",
+          "net": "Net-(U4-FB+)",
+          "type": "input"
+        },
+        "3": {
+          "name": "FB-",
+          "net": "",
+          "type": "passive"
+        },
+        "4": {
+          "name": "S/S",
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "name": "Vin",
+          "net": "VCC",
+          "type": "power_in"
+        },
+        "6": {
+          "name": "GND_S",
+          "net": "GND",
+          "type": "input"
+        },
+        "7": {
+          "name": "GND",
+          "net": "GND",
+          "type": "input"
+        },
+        "8": {
+          "name": "Vsw",
+          "net": "Net-(D10-A)",
+          "type": "input"
+        }
+      },
+      "value": "LT1373"
+    },
+    "C6": {
+      "pins": {
+        "1": {
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "100nF"
+    },
+    "C7": {
+      "pins": {
+        "1": {
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "value": "100nF"
+    },
+    "P2": {
+      "pins": {
+        "1": {
+          "net": "/VPP{slash}MCLR",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "",
+          "type": "passive"
+        },
+        "4": {
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "net": "",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "net": "",
+          "type": "passive"
+        },
+        "8": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "9": {
+          "net": "",
+          "type": "passive"
+        },
+        "10": {
+          "net": "",
+          "type": "passive"
+        },
+        "11": {
+          "net": "",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "",
+          "type": "passive"
+        },
+        "14": {
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "net": "",
+          "type": "passive"
+        },
+        "17": {
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "net": "",
+          "type": "passive"
+        },
+        "19": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "20": {
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        },
+        "21": {
+          "net": "",
+          "type": "passive"
+        },
+        "22": {
+          "net": "",
+          "type": "passive"
+        },
+        "23": {
+          "net": "",
+          "type": "passive"
+        },
+        "24": {
+          "net": "",
+          "type": "passive"
+        },
+        "25": {
+          "net": "",
+          "type": "passive"
+        },
+        "26": {
+          "net": "",
+          "type": "passive"
+        },
+        "27": {
+          "net": "/CLOCK-RB6",
+          "type": "passive"
+        },
+        "28": {
+          "net": "/DATA-RB7",
+          "type": "passive"
+        }
+      },
+      "value": "SUPP28"
+    },
+    "P3": {
+      "pins": {
+        "1": {
+          "net": "/VPP{slash}MCLR",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "",
+          "type": "passive"
+        },
+        "4": {
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "net": "",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "net": "",
+          "type": "passive"
+        },
+        "8": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "9": {
+          "net": "",
+          "type": "passive"
+        },
+        "10": {
+          "net": "",
+          "type": "passive"
+        },
+        "11": {
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        },
+        "12": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "13": {
+          "net": "",
+          "type": "passive"
+        },
+        "14": {
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "net": "",
+          "type": "passive"
+        },
+        "17": {
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "net": "",
+          "type": "passive"
+        },
+        "19": {
+          "net": "",
+          "type": "passive"
+        },
+        "20": {
+          "net": "",
+          "type": "passive"
+        },
+        "21": {
+          "net": "",
+          "type": "passive"
+        },
+        "22": {
+          "net": "",
+          "type": "passive"
+        },
+        "23": {
+          "net": "",
+          "type": "passive"
+        },
+        "24": {
+          "net": "",
+          "type": "passive"
+        },
+        "25": {
+          "net": "",
+          "type": "passive"
+        },
+        "26": {
+          "net": "",
+          "type": "passive"
+        },
+        "27": {
+          "net": "",
+          "type": "passive"
+        },
+        "28": {
+          "net": "",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "",
+          "type": "passive"
+        },
+        "31": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "32": {
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "passive"
+        },
+        "33": {
+          "net": "",
+          "type": "passive"
+        },
+        "34": {
+          "net": "",
+          "type": "passive"
+        },
+        "35": {
+          "net": "",
+          "type": "passive"
+        },
+        "36": {
+          "net": "",
+          "type": "passive"
+        },
+        "37": {
+          "net": "",
+          "type": "passive"
+        },
+        "38": {
+          "net": "",
+          "type": "passive"
+        },
+        "39": {
+          "net": "/CLOCK-RB6",
+          "type": "passive"
+        },
+        "40": {
+          "net": "/DATA-RB7",
+          "type": "passive"
+        }
+      },
+      "value": "SUPP40"
+    },
+    "U1": {
+      "pins": {
+        "1": {
+          "name": "A0",
+          "net": "GND",
+          "type": "input"
+        },
+        "2": {
+          "name": "A1",
+          "net": "GND",
+          "type": "input"
+        },
+        "3": {
+          "name": "A2",
+          "net": "GND",
+          "type": "input"
+        },
+        "4": {
+          "name": "GND",
+          "net": "GND",
+          "type": "power_in"
+        },
+        "5": {
+          "name": "SDA",
+          "net": "/DATA-RB7",
+          "type": "bidirectional"
+        },
+        "6": {
+          "name": "SCL",
+          "net": "/CLOCK-RB6",
+          "type": "input"
+        },
+        "7": {
+          "name": "WP",
+          "net": "",
+          "type": "input"
+        },
+        "8": {
+          "name": "VCC",
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "power_in"
+        }
+      },
+      "value": "24Cxx"
+    },
+    "U5": {
+      "pins": {
+        "1": {
+          "name": "RA2",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "2": {
+          "name": "RA3",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "3": {
+          "name": "T0ckl",
+          "net": "",
+          "type": "output"
+        },
+        "4": {
+          "name": "MCLR",
+          "net": "/VPP{slash}MCLR",
+          "type": "input"
+        },
+        "5": {
+          "name": "VSS",
+          "net": "GND",
+          "type": "power_in"
+        },
+        "6": {
+          "name": "RB0",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "7": {
+          "name": "RB1",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "8": {
+          "name": "RB2",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "9": {
+          "name": "RB3",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "10": {
+          "name": "RB4",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "11": {
+          "name": "RB5",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "12": {
+          "name": "ICSPC/RB6",
+          "net": "/CLOCK-RB6",
+          "type": "bidirectional"
+        },
+        "13": {
+          "name": "ICSPD/RB7",
+          "net": "/DATA-RB7",
+          "type": "bidirectional"
+        },
+        "14": {
+          "name": "VDD",
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "power_in"
+        },
+        "15": {
+          "name": "OSC2/CLKO",
+          "net": "",
+          "type": "output"
+        },
+        "16": {
+          "name": "OSC1/CLKI",
+          "net": "",
+          "type": "input"
+        },
+        "17": {
+          "name": "RA0",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "18": {
+          "name": "RA1",
+          "net": "",
+          "type": "bidirectional"
+        }
+      },
+      "value": "PIC_18_PINS"
+    },
+    "U6": {
+      "pins": {
+        "1": {
+          "name": "VDD",
+          "net": "/pic_sockets/VCC_PIC",
+          "type": "power_in"
+        },
+        "2": {
+          "name": "GP5/OSC1",
+          "net": "",
+          "type": "input"
+        },
+        "3": {
+          "name": "GP4/OSC2",
+          "net": "",
+          "type": "input"
+        },
+        "4": {
+          "name": "GP3/MCLR",
+          "net": "/VPP{slash}MCLR",
+          "type": "input"
+        },
+        "5": {
+          "name": "GP2",
+          "net": "",
+          "type": "input"
+        },
+        "6": {
+          "name": "GP1",
+          "net": "/CLOCK-RB6",
+          "type": "input"
+        },
+        "7": {
+          "name": "GP0",
+          "net": "/DATA-RB7",
+          "type": "input"
+        },
+        "8": {
+          "name": "VSS",
+          "net": "GND",
+          "type": "power_in"
+        }
+      },
+      "value": "PIC_8_PINS"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npm test *)",
+      "Bash(npx tsx *)",
+      "Bash(npx prettier *)",
+      "Bash(npx oxlint *)",
+      "Bash(bun *)",
+      "Bash(strings *)",
+      "Bash(xxd *)",
+      "Bash(hexdump *)",
+      "Bash(wc *)",
+      "Bash(git *)",
+      "Bash(gh *)",
+      "Bash(ls *)",
+      "Bash(mkdir *)",
+      "Bash(rm tmp/*)",
+      "Bash(mv tmp/*)",
+      "Bash(cp tmp/*)",
+      "Bash(echo *)",
+      "Bash(which *)",
+      "Bash(node *)",
+      "Bash(jq *)"
+    ]
+  },
+  "enabledPlugins": {
+    "decision-tables@decision-tables": true
+  },
+  "extraKnownMarketplaces": {
+    "decision-tables": {
+      "source": {
+        "source": "github",
+        "repo": "valentinozegna/decision-tables"
+      }
+    }
+  }
+}

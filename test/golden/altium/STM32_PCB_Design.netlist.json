@@ -1,0 +1,1432 @@
+{
+  "universalNetlistSchemaVersion": 4,
+  "metadata": {
+    "generatedAt": "2026-11-21T23:30:36.919Z",
+    "netlistHash": "sha256:3ff6611c74997f5b00ae8610ac2eb2bdc7b67d82cbefe70acaef616d7e2b51c0",
+    "origin": {
+      "type": "vendor",
+      "source": {
+        "vendor": "Altium",
+        "fileType": ".prjpcb"
+      }
+    }
+  },
+  "nets": {
+    "+3V3": {
+      "U2": [
+        "1",
+        "9",
+        "24",
+        "36",
+        "48"
+      ],
+      "C9": [
+        "2"
+      ],
+      "C10": [
+        "2"
+      ],
+      "C11": [
+        "2"
+      ],
+      "C12": [
+        "2"
+      ],
+      "C13": [
+        "2"
+      ],
+      "C14": [
+        "2"
+      ],
+      "R5": [
+        "2"
+      ],
+      "U3": [
+        "8",
+        "13"
+      ],
+      "C8": [
+        "2"
+      ],
+      "C6": [
+        "2"
+      ],
+      "U1": [
+        "2",
+        "4"
+      ],
+      "C4": [
+        "1"
+      ],
+      "D1": [
+        "2"
+      ],
+      "R2": [
+        "2"
+      ],
+      "R3": [
+        "2"
+      ],
+      "J3": [
+        "1"
+      ],
+      "J2": [
+        "1"
+      ]
+    },
+    "MCU OSC IN": {
+      "U2": [
+        "5"
+      ],
+      "X1": [
+        "1"
+      ],
+      "C17": [
+        "2"
+      ]
+    },
+    "MCU OSC OUT": {
+      "U2": [
+        "6"
+      ],
+      "R6": [
+        "1"
+      ]
+    },
+    "MCU_NRST": {
+      "U2": [
+        "7"
+      ],
+      "C16": [
+        "2"
+      ],
+      "R5": [
+        "1"
+      ],
+      "J3": [
+        "3"
+      ]
+    },
+    "GND": {
+      "U2": [
+        "8",
+        "23",
+        "35",
+        "47",
+        "49"
+      ],
+      "X1": [
+        "2",
+        "4"
+      ],
+      "C9": [
+        "1"
+      ],
+      "C10": [
+        "1"
+      ],
+      "C11": [
+        "1"
+      ],
+      "C12": [
+        "1"
+      ],
+      "C13": [
+        "1"
+      ],
+      "C14": [
+        "1"
+      ],
+      "C15": [
+        "1"
+      ],
+      "C16": [
+        "1"
+      ],
+      "R7": [
+        "1"
+      ],
+      "C17": [
+        "1"
+      ],
+      "C18": [
+        "1"
+      ],
+      "U3": [
+        "1",
+        "9",
+        "11",
+        "18",
+        "25"
+      ],
+      "C8": [
+        "1"
+      ],
+      "C5": [
+        "1"
+      ],
+      "C6": [
+        "1"
+      ],
+      "C7": [
+        "1"
+      ],
+      "J1": [
+        "5"
+      ],
+      "U1": [
+        "1"
+      ],
+      "C1": [
+        "1"
+      ],
+      "C2": [
+        "1"
+      ],
+      "C3": [
+        "2"
+      ],
+      "C4": [
+        "2"
+      ],
+      "R1": [
+        "1"
+      ],
+      "R4": [
+        "2"
+      ],
+      "J3": [
+        "5"
+      ],
+      "J2": [
+        "6"
+      ]
+    },
+    "MCU_PA4": {
+      "U2": [
+        "14"
+      ],
+      "J2": [
+        "2"
+      ]
+    },
+    "MCU_PA5": {
+      "U2": [
+        "15"
+      ],
+      "J2": [
+        "3"
+      ]
+    },
+    "MCU_PA6": {
+      "U2": [
+        "16"
+      ],
+      "J2": [
+        "4"
+      ]
+    },
+    "MCU_PA7": {
+      "U2": [
+        "17"
+      ],
+      "J2": [
+        "5"
+      ]
+    },
+    "MCU_VCAP1": {
+      "U2": [
+        "22"
+      ],
+      "C15": [
+        "2"
+      ]
+    },
+    "MCU_LED_A": {
+      "U2": [
+        "26"
+      ],
+      "D2": [
+        "2"
+      ]
+    },
+    "USB_D_N": {
+      "U2": [
+        "32"
+      ],
+      "J1": [
+        "2"
+      ]
+    },
+    "USB_D_P": {
+      "U2": [
+        "33"
+      ],
+      "J1": [
+        "3"
+      ]
+    },
+    "MCU_SWDIO": {
+      "U2": [
+        "34"
+      ],
+      "J3": [
+        "2"
+      ]
+    },
+    "MCU_SCLK": {
+      "U2": [
+        "37"
+      ],
+      "J3": [
+        "4"
+      ]
+    },
+    "MCU_SWO": {
+      "U2": [
+        "39"
+      ],
+      "J3": [
+        "6"
+      ]
+    },
+    "IMU _SCL": {
+      "U2": [
+        "42"
+      ],
+      "U3": [
+        "23"
+      ],
+      "R2": [
+        "1"
+      ]
+    },
+    "IMU _SDA": {
+      "U2": [
+        "43"
+      ],
+      "U3": [
+        "24"
+      ],
+      "R3": [
+        "1"
+      ]
+    },
+    "MCU_BOOT0": {
+      "U2": [
+        "44"
+      ],
+      "R7": [
+        "2"
+      ]
+    },
+    "IMU INT": {
+      "U2": [
+        "45"
+      ],
+      "U3": [
+        "12"
+      ]
+    },
+    "XTAL IN": {
+      "X1": [
+        "3"
+      ],
+      "C18": [
+        "2"
+      ],
+      "R6": [
+        "2"
+      ]
+    },
+    "IMU REGOUT": {
+      "U3": [
+        "10"
+      ],
+      "C5": [
+        "2"
+      ]
+    },
+    "IMU CPOUT": {
+      "U3": [
+        "20"
+      ],
+      "C7": [
+        "2"
+      ]
+    },
+    "VBUS": {
+      "J1": [
+        "1"
+      ],
+      "FB1": [
+        "1"
+      ],
+      "C1": [
+        "2"
+      ]
+    },
+    "+5V": {
+      "U1": [
+        "3"
+      ],
+      "FB1": [
+        "2"
+      ],
+      "C2": [
+        "2"
+      ],
+      "C3": [
+        "1"
+      ]
+    },
+    "LED_P_K": {
+      "D1": [
+        "1"
+      ],
+      "R1": [
+        "2"
+      ]
+    },
+    "MCU_LED_K": {
+      "D2": [
+        "1"
+      ],
+      "R4": [
+        "1"
+      ]
+    }
+  },
+  "components": {
+    "U2": {
+      "pins": {
+        "1": {
+          "name": "VBAT",
+          "net": "+3V3",
+          "type": "power"
+        },
+        "2": {
+          "name": "PC13-ANTI_TAMP",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "3": {
+          "name": "PC14-OSC32_IN",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "4": {
+          "name": "PC15-OSC32_OUT",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "5": {
+          "name": "PH0-OSC_IN",
+          "net": "MCU OSC IN",
+          "type": "bidirectional"
+        },
+        "6": {
+          "name": "PH1-OSC_OUT",
+          "net": "MCU OSC OUT",
+          "type": "bidirectional"
+        },
+        "7": {
+          "name": "NRST",
+          "net": "MCU_NRST",
+          "type": "bidirectional"
+        },
+        "8": {
+          "name": "VSSA",
+          "net": "GND",
+          "type": "power"
+        },
+        "9": {
+          "name": "VREF+",
+          "net": "+3V3",
+          "type": "power"
+        },
+        "10": {
+          "name": "PA0-WKUP",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "11": {
+          "name": "PA1",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "12": {
+          "name": "PA2",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "13": {
+          "name": "PA3",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "14": {
+          "name": "PA4",
+          "net": "MCU_PA4",
+          "type": "bidirectional"
+        },
+        "15": {
+          "name": "PA5",
+          "net": "MCU_PA5",
+          "type": "bidirectional"
+        },
+        "16": {
+          "name": "PA6",
+          "net": "MCU_PA6",
+          "type": "bidirectional"
+        },
+        "17": {
+          "name": "PA7",
+          "net": "MCU_PA7",
+          "type": "bidirectional"
+        },
+        "18": {
+          "name": "PB0",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "19": {
+          "name": "PB1",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "20": {
+          "name": "PB2",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "21": {
+          "name": "PB10",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "22": {
+          "name": "VCAP1",
+          "net": "MCU_VCAP1",
+          "type": "passive"
+        },
+        "23": {
+          "name": "VSS",
+          "net": "GND",
+          "type": "power"
+        },
+        "24": {
+          "name": "VDD",
+          "net": "+3V3",
+          "type": "power"
+        },
+        "25": {
+          "name": "PB12",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "26": {
+          "name": "PB13",
+          "net": "MCU_LED_A",
+          "type": "bidirectional"
+        },
+        "27": {
+          "name": "PB14",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "28": {
+          "name": "PB15",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "29": {
+          "name": "PA8",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "30": {
+          "name": "PA9",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "31": {
+          "name": "PA10",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "32": {
+          "name": "PA11",
+          "net": "USB_D_N",
+          "type": "bidirectional"
+        },
+        "33": {
+          "name": "PA12",
+          "net": "USB_D_P",
+          "type": "bidirectional"
+        },
+        "34": {
+          "name": "PA13",
+          "net": "MCU_SWDIO",
+          "type": "bidirectional"
+        },
+        "35": {
+          "name": "VSS",
+          "net": "GND",
+          "type": "power"
+        },
+        "36": {
+          "name": "VDD",
+          "net": "+3V3",
+          "type": "power"
+        },
+        "37": {
+          "name": "PA14",
+          "net": "MCU_SCLK",
+          "type": "bidirectional"
+        },
+        "38": {
+          "name": "PA15",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "39": {
+          "name": "PB3",
+          "net": "MCU_SWO",
+          "type": "bidirectional"
+        },
+        "40": {
+          "name": "PB4",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "41": {
+          "name": "PB5",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "42": {
+          "name": "PB6",
+          "net": "IMU _SCL",
+          "type": "bidirectional"
+        },
+        "43": {
+          "name": "PB7",
+          "net": "IMU _SDA",
+          "type": "bidirectional"
+        },
+        "44": {
+          "name": "BOOT0",
+          "net": "MCU_BOOT0",
+          "type": "input"
+        },
+        "45": {
+          "name": "PB8",
+          "net": "IMU INT",
+          "type": "bidirectional"
+        },
+        "46": {
+          "name": "PB9",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "47": {
+          "name": "VSS",
+          "net": "GND",
+          "type": "power"
+        },
+        "48": {
+          "name": "VDD",
+          "net": "+3V3",
+          "type": "power"
+        },
+        "49": {
+          "name": "EP",
+          "net": "GND",
+          "type": "power"
+        }
+      },
+      "description": "ARM Cortex-M4 32-bit MCU+FPU, 512 KB Flash, 128 KB RAM, 36 I/Os, 48-Pin UFQFPN, -40 to 85 degC, Tray",
+      "comment": "STM32F411CEU6"
+    },
+    "X1": {
+      "pins": {
+        "1": {
+          "name": "X1",
+          "net": "MCU OSC IN",
+          "type": "passive"
+        },
+        "2": {
+          "name": "GND",
+          "net": "GND",
+          "type": "power"
+        },
+        "3": {
+          "name": "X2",
+          "net": "XTAL IN",
+          "type": "passive"
+        },
+        "4": {
+          "name": "GND",
+          "net": "GND",
+          "type": "power"
+        }
+      },
+      "manufacturer": "Epson",
+      "description": "MHz Range Crystal, 24 MHz, -40 to 85 degC, 4-Pin SMD, RoHS, Tape and Reel",
+      "comment": "TSX-3225 24.0000MF15X-AC3"
+    },
+    "C9": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "2.2u",
+      "value": "0.10μF"
+    },
+    "C10": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "C11": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "C12": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "C13": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "C14": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "C15": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "MCU_VCAP1",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "2.2u",
+      "value": "0.10μF"
+    },
+    "C16": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "MCU_NRST",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "R7": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "MCU_BOOT0",
+          "type": "passive"
+        }
+      },
+      "description": "RES Thick Film, 0Ω, 0.063W, 0402",
+      "comment": "10k"
+    },
+    "R5": {
+      "pins": {
+        "1": {
+          "net": "MCU_NRST",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "description": "RES Thick Film, 0Ω, 0.063W, 0402",
+      "comment": "10k"
+    },
+    "C17": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "MCU OSC IN",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "10p",
+      "value": "0.10μF"
+    },
+    "C18": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "XTAL IN",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "10p",
+      "value": "0.10μF"
+    },
+    "R6": {
+      "pins": {
+        "1": {
+          "net": "MCU OSC OUT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "XTAL IN",
+          "type": "passive"
+        }
+      },
+      "description": "RES Thick Film, 0Ω, 0.063W, 0402",
+      "comment": "0R"
+    },
+    "U3": {
+      "pins": {
+        "1": {
+          "name": "CLKIN",
+          "net": "GND",
+          "type": "input"
+        },
+        "2": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "4": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "6": {
+          "name": "AUX_DA",
+          "net": "",
+          "type": "bidirectional"
+        },
+        "7": {
+          "name": "AUX_CL",
+          "net": "",
+          "type": "output"
+        },
+        "8": {
+          "name": "VLOGIC",
+          "net": "+3V3",
+          "type": "power"
+        },
+        "9": {
+          "name": "AD0",
+          "net": "GND",
+          "type": "input"
+        },
+        "10": {
+          "name": "REGOUT",
+          "net": "IMU REGOUT",
+          "type": "passive"
+        },
+        "11": {
+          "name": "FSYNC",
+          "net": "GND",
+          "type": "input"
+        },
+        "12": {
+          "name": "INT",
+          "net": "IMU INT",
+          "type": "open_collector"
+        },
+        "13": {
+          "name": "VDD",
+          "net": "+3V3",
+          "type": "power"
+        },
+        "14": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "17": {
+          "name": "NC",
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "name": "GND",
+          "net": "GND",
+          "type": "power"
+        },
+        "19": {
+          "name": "RESV",
+          "net": "",
+          "type": "passive"
+        },
+        "20": {
+          "name": "CPOUT",
+          "net": "IMU CPOUT",
+          "type": "passive"
+        },
+        "21": {
+          "name": "RESV",
+          "net": "",
+          "type": "passive"
+        },
+        "22": {
+          "name": "CLKOUT",
+          "net": "",
+          "type": "output"
+        },
+        "23": {
+          "name": "SCL",
+          "net": "IMU _SCL",
+          "type": "input"
+        },
+        "24": {
+          "name": "SDA",
+          "net": "IMU _SDA",
+          "type": "bidirectional"
+        },
+        "25": {
+          "name": "EP",
+          "net": "GND",
+          "type": "power"
+        }
+      },
+      "manufacturer": "InvenSense",
+      "description": "3-Axis Gyroscope, Accelerometer and a Digital Motion Processor(TM) (DMP), 2.375 to 3.46 V, -40 to 85 degC, 24-Pin QFN, RoHS, Tape and Reel",
+      "comment": "MPU-6050"
+    },
+    "C8": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "C5": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "IMU REGOUT",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "100n",
+      "value": "0.10μF"
+    },
+    "C6": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "10n",
+      "value": "0.10μF"
+    },
+    "C7": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "IMU CPOUT",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "2.2n",
+      "value": "0.10μF"
+    },
+    "J1": {
+      "pins": {
+        "1": {
+          "name": "VBUS",
+          "net": "VBUS",
+          "type": "power"
+        },
+        "2": {
+          "name": "D-",
+          "net": "USB_D_N",
+          "type": "bidirectional"
+        },
+        "3": {
+          "name": "D+",
+          "net": "USB_D_P",
+          "type": "bidirectional"
+        },
+        "4": {
+          "name": "ID",
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "name": "GND",
+          "net": "GND",
+          "type": "power"
+        },
+        "6": {
+          "name": "MNT 1",
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "name": "MNT 2",
+          "net": "",
+          "type": "passive"
+        },
+        "8": {
+          "name": "MNT 3",
+          "net": "",
+          "type": "passive"
+        },
+        "9": {
+          "name": "MNT 4",
+          "net": "",
+          "type": "passive"
+        },
+        "10": {
+          "name": "MNT 5",
+          "net": "",
+          "type": "passive"
+        },
+        "11": {
+          "name": "MNT 6",
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "mpn": "473460001",
+      "manufacturer": "Molex",
+      "description": "CONN RCPT USB2.0 MICRO B SMD R/A",
+      "comment": "473460001"
+    },
+    "U1": {
+      "pins": {
+        "1": {
+          "name": "Ground",
+          "net": "GND",
+          "type": "power"
+        },
+        "2": {
+          "name": "VOUT",
+          "net": "+3V3",
+          "type": "passive"
+        },
+        "3": {
+          "name": "VIN",
+          "net": "+5V",
+          "type": "power"
+        },
+        "4": {
+          "name": "VOUT",
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "mpn": "AMS1117-3.3",
+      "manufacturer": "Advanced Monolithic Systems",
+      "description": "LDO Voltage Regulators 1A, 3.3V",
+      "comment": "AMS1117-3.3"
+    },
+    "FB1": {
+      "pins": {
+        "1": {
+          "net": "VBUS",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+5V",
+          "type": "passive"
+        }
+      },
+      "description": "Chip Ferrite Bead, 0603, 5Ω @ 100MHz, 0.05Ω, 25%, 800mA",
+      "comment": "120R"
+    },
+    "C1": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "VBUS",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "2.2u",
+      "value": "0.10μF"
+    },
+    "C2": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+5V",
+          "type": "passive"
+        }
+      },
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "description": "CAP CER 0.1UF 16V X7R 0402",
+      "comment": "2.2u",
+      "value": "0.10μF"
+    },
+    "C3": {
+      "pins": {
+        "1": {
+          "net": "+5V",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "description": "General Purpose Ceramic Capacitor, 0805, 100nF, 10%, X7R, 0.15, 50V",
+      "comment": "22u"
+    },
+    "C4": {
+      "pins": {
+        "1": {
+          "net": "+3V3",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "description": "General Purpose Ceramic Capacitor, 0805, 100nF, 10%, X7R, 0.15, 50V",
+      "comment": "22u"
+    },
+    "D1": {
+      "pins": {
+        "1": {
+          "name": "C",
+          "net": "LED_P_K",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "description": "LED YELLOW/GREEN CLEAR 1006 SMD",
+      "comment": "SML-P11MTT86"
+    },
+    "R1": {
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "LED_P_K",
+          "type": "passive"
+        }
+      },
+      "description": "RES Thick Film, 0Ω, 0.063W, 0402",
+      "comment": "1k"
+    },
+    "D2": {
+      "pins": {
+        "1": {
+          "name": "C",
+          "net": "MCU_LED_K",
+          "type": "passive"
+        },
+        "2": {
+          "name": "A",
+          "net": "MCU_LED_A",
+          "type": "passive"
+        }
+      },
+      "description": "LED RED CLEAR 1006 SMD",
+      "comment": "SML-P11UTT86"
+    },
+    "R4": {
+      "pins": {
+        "1": {
+          "net": "MCU_LED_K",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive"
+        }
+      },
+      "description": "RES Thick Film, 0Ω, 0.063W, 0402",
+      "comment": "1k"
+    },
+    "R2": {
+      "pins": {
+        "1": {
+          "net": "IMU _SCL",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "description": "RES Thick Film, 0Ω, 0.063W, 0402",
+      "comment": "2.2k"
+    },
+    "R3": {
+      "pins": {
+        "1": {
+          "net": "IMU _SDA",
+          "type": "passive"
+        },
+        "2": {
+          "net": "+3V3",
+          "type": "passive"
+        }
+      },
+      "description": "RES Thick Film, 0Ω, 0.063W, 0402",
+      "comment": "2.2k"
+    },
+    "J3": {
+      "pins": {
+        "1": {
+          "name": "VCC",
+          "net": "+3V3",
+          "type": "bidirectional"
+        },
+        "2": {
+          "name": "TMS",
+          "net": "MCU_SWDIO",
+          "type": "bidirectional"
+        },
+        "3": {
+          "name": "R\\E\\S\\E\\T\\\\",
+          "net": "MCU_NRST",
+          "type": "bidirectional"
+        },
+        "4": {
+          "name": "TCK",
+          "net": "MCU_SCLK",
+          "type": "bidirectional"
+        },
+        "5": {
+          "name": "GND",
+          "net": "GND",
+          "type": "bidirectional"
+        },
+        "6": {
+          "name": "TDO",
+          "net": "MCU_SWO",
+          "type": "bidirectional"
+        }
+      },
+      "description": "CortexÂ® Plug-Of-Nailsâ„¢ Adapter Cable",
+      "comment": "TC2030-CTX",
+      "value": "*"
+    },
+    "J2": {
+      "pins": {
+        "1": {
+          "net": "+3V3",
+          "type": "passive"
+        },
+        "2": {
+          "net": "MCU_PA4",
+          "type": "passive"
+        },
+        "3": {
+          "net": "MCU_PA5",
+          "type": "passive"
+        },
+        "4": {
+          "net": "MCU_PA6",
+          "type": "passive"
+        },
+        "5": {
+          "net": "MCU_PA7",
+          "type": "passive"
+        },
+        "6": {
+          "net": "GND",
+          "type": "passive"
+        },
+        "7": {
+          "name": "MNT 1",
+          "net": "",
+          "type": "passive"
+        },
+        "8": {
+          "name": "MNT 2",
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "CONN HEADER SMD R/A 6POS 1.25MM",
+      "comment": "SM06B-GHS-TB(LF)(SN)"
+    }
+  },
+  "netProperties": {
+    "USB_D_P": {
+      "DIFFERENTIAL_PAIR": "USB_D"
+    },
+    "USB_D_N": {
+      "DIFFERENTIAL_PAIR": "USB_D"
+    }
+  }
+}

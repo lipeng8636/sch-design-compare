@@ -1,0 +1,3856 @@
+{
+  "universalNetlistSchemaVersion": 4,
+  "metadata": {
+    "generatedAt": "2026-11-21T23:30:38.536Z",
+    "netlistHash": "sha256:6ff1261a050db0c420d11f6e244ef534c0e5a9ce18badb1e9e824fffb0c42a90",
+    "origin": {
+      "type": "vendor",
+      "source": {
+        "vendor": "Altium",
+        "fileType": ".prjpcb"
+      }
+    }
+  },
+  "nets": {
+    "VBATT": {
+      "BSPD_CONN": [
+        "1"
+      ],
+      "R2": [
+        "2"
+      ],
+      "WHEEL_SPEED_BL_CONN": [
+        "1"
+      ],
+      "WHEEL_SPEED_BR_CONN": [
+        "1"
+      ]
+    },
+    "NetFL_DAMPER_CONN_2": {
+      "FL_DAMPER_CONN": [
+        "2"
+      ]
+    },
+    "NetFR_DAMPER_CONN_2": {
+      "FR_DAMPER_CONN": [
+        "2"
+      ]
+    },
+    "NetECU_CONN_B_17": {
+      "ECU_CONN_B": [
+        "17"
+      ]
+    },
+    "NetECU_CONN_B_18": {
+      "ECU_CONN_B": [
+        "18"
+      ]
+    },
+    "NetRL_DAMP_CONN_1": {
+      "RL_DAMP_CONN": [
+        "1"
+      ]
+    },
+    "NetRL_DAMP_CONN_2": {
+      "RL_DAMP_CONN": [
+        "2"
+      ]
+    },
+    "NetRL_DAMP_CONN_3": {
+      "RL_DAMP_CONN": [
+        "3"
+      ]
+    },
+    "NetRR_DAMP_CONN_1": {
+      "RR_DAMP_CONN": [
+        "1"
+      ]
+    },
+    "NetRR_DAMP_CONN_2": {
+      "RR_DAMP_CONN": [
+        "2"
+      ]
+    },
+    "NetRR_DAMP_CONN_3": {
+      "RR_DAMP_CONN": [
+        "3"
+      ]
+    },
+    "NetPDM_CONN_A_6": {
+      "PDM_CONN_A": [
+        "6"
+      ]
+    },
+    "TPS_VOLTAGE": {
+      "BSPD_CONN": [
+        "5"
+      ],
+      "ECU_CONN_C": [
+        "16"
+      ],
+      "THROTTLE_BODY_CONN": [
+        "5"
+      ],
+      "REAR_LOOM_CONN": [
+        "27"
+      ]
+    },
+    "CAN_P": {
+      "STEERING_QUICK_CONN": [
+        "3"
+      ],
+      "P?": [
+        "5"
+      ],
+      "STEERING_BULKHEAD_CONN": [
+        "3"
+      ],
+      "DATALOGGER_CAN_CONN": [
+        "1"
+      ],
+      "ECU_CAN_CONNECTOR?": [
+        "1"
+      ],
+      "LAMBDA_SEN_CONN": [
+        "3"
+      ],
+      "REAR_LOOM_CONN": [
+        "20"
+      ]
+    },
+    "CAN_N": {
+      "STEERING_QUICK_CONN": [
+        "4"
+      ],
+      "P?": [
+        "4"
+      ],
+      "STEERING_BULKHEAD_CONN": [
+        "4"
+      ],
+      "DATALOGGER_CAN_CONN": [
+        "2"
+      ],
+      "ECU_CAN_CONNECTOR?": [
+        "2"
+      ],
+      "LAMBDA_SEN_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "22"
+      ]
+    },
+    "DRIVER_SWITCH_1": {
+      "STEERING_QUICK_CONN": [
+        "5"
+      ],
+      "STEERING_BULKHEAD_CONN": [
+        "5"
+      ],
+      "ECU_CONN_D": [
+        "2"
+      ]
+    },
+    "DRIVER_SWITCH_2": {
+      "STEERING_QUICK_CONN": [
+        "6"
+      ],
+      "STEERING_BULKHEAD_CONN": [
+        "6"
+      ],
+      "ECU_CONN_D": [
+        "8"
+      ]
+    },
+    "DRIVER_SWITCH_3": {
+      "STEERING_QUICK_CONN": [
+        "7"
+      ],
+      "STEERING_BULKHEAD_CONN": [
+        "7"
+      ],
+      "ECU_CONN_D": [
+        "9"
+      ]
+    },
+    "DRIVER_SWITCH_4": {
+      "STEERING_QUICK_CONN": [
+        "8"
+      ],
+      "STEERING_BULKHEAD_CONN": [
+        "8"
+      ],
+      "ECU_CONN_D": [
+        "10"
+      ]
+    },
+    "KILL_SWITCH_IN": {
+      "KILL_SWITCH_CONN": [
+        "1"
+      ],
+      "DASH_BULKHEAD_CONN": [
+        "9"
+      ],
+      "PDM_CONN_A": [
+        "19"
+      ]
+    },
+    "FL_DAMPER_POT": {
+      "DASH_BULKHEAD_CONN": [
+        "2"
+      ],
+      "DATA_LOGGER_CONN": [
+        "22"
+      ]
+    },
+    "FR_DAMPER_POT": {
+      "DASH_BULKHEAD_CONN": [
+        "5"
+      ],
+      "DATA_LOGGER_CONN": [
+        "21"
+      ]
+    },
+    "PDM_CAN_GND": {
+      "DASH_BULKHEAD_CONN": [
+        "7",
+        "3",
+        "6",
+        "8",
+        "10"
+      ],
+      "BSPD_CONN": [
+        "6"
+      ],
+      "FAN_CONN": [
+        "1"
+      ],
+      "FAN_CONN?": [
+        "1"
+      ],
+      "LAMBDA_SEN_CONN": [
+        "1"
+      ],
+      "BRAKE_OT_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "10",
+        "18",
+        "6",
+        "14",
+        "30",
+        "34",
+        "38",
+        "41",
+        "42",
+        "47",
+        "48"
+      ],
+      "UNDERLEGS_BULKHEAD_CONN": [
+        "2",
+        "5",
+        "8",
+        "11"
+      ],
+      "FL_DAMPER_CONN": [
+        "3"
+      ],
+      "FR_DAMPER_CONN": [
+        "3"
+      ],
+      "STEERING_QUICK_CONN": [
+        "2"
+      ],
+      "STEERING_BULKHEAD_CONN": [
+        "2"
+      ],
+      "GEAR_POS_CONN": [
+        "3"
+      ],
+      "FUEL_PRES_CONN": [
+        "3"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "3",
+        "7",
+        "8",
+        "12",
+        "15"
+      ],
+      "REAR_WHEEL_BULK": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "14"
+      ],
+      "STEERING_ANGLE_SEN_CONN": [
+        "3"
+      ],
+      "P?": [
+        "1"
+      ],
+      "KILL_SWITCH_CONN": [
+        "2"
+      ],
+      "DATA_LOGGER_CONN": [
+        "7"
+      ],
+      "ECU_CONN_A": [
+        "24",
+        "25",
+        "32"
+      ],
+      "ECU_CONN_C": [
+        "10",
+        "11"
+      ],
+      "ENGINE_SPEED_CONN": [
+        "3"
+      ],
+      "ENGINE_CAM_SEN_CONN": [
+        "3"
+      ],
+      "INLET_MANI_PRESSURE_CONN": [
+        "3"
+      ],
+      "WHEEL_SPEED_BL_CONN": [
+        "3"
+      ],
+      "WHEEL_SPEED_BR_CONN": [
+        "3"
+      ],
+      "GEAR_SHIFT_ACT_CONN": [
+        "2",
+        "4"
+      ],
+      "IGNITION_CONN": [
+        "4"
+      ],
+      "TURBO_CONN": [
+        "2",
+        "4"
+      ],
+      "FUEL_PUMP_CONN": [
+        "3",
+        "4"
+      ],
+      "INJECTOR_CONN": [
+        "4",
+        "5"
+      ],
+      "BRAKE_LIGHT_CONN": [
+        "1"
+      ],
+      "KNOCK_CONN": [
+        "3"
+      ],
+      "PDM_CONN_A": [
+        "28"
+      ],
+      "PDM_CONN_B": [
+        "22"
+      ],
+      "APPS_CONN2": [
+        "3"
+      ],
+      "FRONT_BR_PRES?": [
+        "3"
+      ],
+      "REAR_BR_PRES?": [
+        "3"
+      ],
+      "TRANSPONDER_CONN": [
+        "2"
+      ],
+      "WHEEL_SPEED_FL_CONN": [
+        "3"
+      ],
+      "WHEEL_SPEED_FR_CONN": [
+        "3"
+      ]
+    },
+    "STEERING_POWER": {
+      "STEERING_BULKHEAD_CONN": [
+        "1"
+      ],
+      "STEERING_QUICK_CONN": [
+        "1"
+      ],
+      "PDM_CONN_A": [
+        "8"
+      ]
+    },
+    "DATA_LOGGER_VBATT": {
+      "DATA_LOGGER_CONN": [
+        "8"
+      ],
+      "PDM_CONN_A": [
+        "9",
+        "17"
+      ]
+    },
+    "DL_ETH_TX_P": {
+      "DATA_LOGGER_CONN": [
+        "67"
+      ],
+      "DATALOGGER_ETH_CONN": [
+        "1"
+      ]
+    },
+    "DL_ETH_TX_N": {
+      "DATA_LOGGER_CONN": [
+        "68"
+      ],
+      "DATALOGGER_ETH_CONN": [
+        "2"
+      ]
+    },
+    "DL_CAN1_N": {
+      "DATA_LOGGER_CONN": [
+        "73"
+      ],
+      "DATA_LOGGER_CAN_CONN": [
+        "2"
+      ]
+    },
+    "DL_CAN1_P": {
+      "DATA_LOGGER_CONN": [
+        "74"
+      ],
+      "DATA_LOGGER_CAN_CONN": [
+        "1"
+      ]
+    },
+    "DL_ETH_RX_P": {
+      "DATA_LOGGER_CONN": [
+        "77"
+      ],
+      "DATALOGGER_ETH_CONN": [
+        "3"
+      ]
+    },
+    "DL_ETH_RX_N": {
+      "DATA_LOGGER_CONN": [
+        "78"
+      ],
+      "DATALOGGER_ETH_CONN": [
+        "4"
+      ]
+    },
+    "OIL_PRESSURE_SWITCH": {
+      "ECU_CONN_A": [
+        "2"
+      ],
+      "OIL_PRESSURE_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "3"
+      ]
+    },
+    "COOLANT_TEMP": {
+      "ECU_CONN_A": [
+        "1"
+      ],
+      "COOLANT_TEMP_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "9"
+      ]
+    },
+    "SEN_5V_C1": {
+      "ECU_CONN_A": [
+        "10"
+      ],
+      "FUEL_COMP_SEN_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "31"
+      ]
+    },
+    "SEN_5V_C2": {
+      "ECU_CONN_A": [
+        "18"
+      ],
+      "ENGINE_SPEED_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "43"
+      ]
+    },
+    "SEN_5V_B2": {
+      "ECU_CONN_A": [
+        "19"
+      ],
+      "ENGINE_CAM_SEN_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "37"
+      ]
+    },
+    "SEN_0V_C1": {
+      "ECU_CONN_A": [
+        "26"
+      ],
+      "COOLANT_TEMP_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "11"
+      ]
+    },
+    "SEN_0V_C2": {
+      "ECU_CONN_A": [
+        "27"
+      ],
+      "THROTTLE_BODY_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "21"
+      ]
+    },
+    "ECU_CAN2_P": {
+      "ECU_CONN_A": [
+        "30"
+      ],
+      "ECU_CAN_CONNECTOR": [
+        "1"
+      ]
+    },
+    "ECU_CAN2_N": {
+      "ECU_CONN_A": [
+        "31"
+      ],
+      "ECU_CAN_CONNECTOR": [
+        "2"
+      ]
+    },
+    "SEN_0V_B1": {
+      "ECU_CONN_A": [
+        "33"
+      ],
+      "FUEL_COMP_SEN_CONN": [
+        "3"
+      ],
+      "REAR_LOOM_CONN": [
+        "35"
+      ]
+    },
+    "SEN_0V_A1": {
+      "ECU_CONN_A": [
+        "34"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "6"
+      ],
+      "APPS_CONN1": [
+        "3"
+      ]
+    },
+    "WHEEL_SPEED_FL": {
+      "ECU_CONN_B": [
+        "3"
+      ],
+      "WHEEL_SPEED_FL_CONN": [
+        "2"
+      ],
+      "UNDERLEGS_BULKHEAD_CONN": [
+        "7"
+      ]
+    },
+    "WHEEL_SPEED_FR": {
+      "ECU_CONN_B": [
+        "4"
+      ],
+      "WHEEL_SPEED_FR_CONN": [
+        "2"
+      ],
+      "UNDERLEGS_BULKHEAD_CONN": [
+        "10"
+      ]
+    },
+    "WHEEL_SPEED_BL": {
+      "ECU_CONN_B": [
+        "5"
+      ],
+      "WHEEL_SPEED_BL_CONN": [
+        "2"
+      ],
+      "REAR_WHEEL_BULK": [
+        "8"
+      ]
+    },
+    "WHEEL_SPEED_BR": {
+      "ECU_CONN_B": [
+        "6"
+      ],
+      "WHEEL_SPEED_BR_CONN": [
+        "2"
+      ],
+      "REAR_WHEEL_BULK": [
+        "11"
+      ]
+    },
+    "ECU_VBATT": {
+      "ECU_CONN_B": [
+        "13",
+        "19"
+      ],
+      "ECU_CONN_C": [
+        "26"
+      ],
+      "PDM_CONN_B": [
+        "3",
+        "5",
+        "7",
+        "9",
+        "11",
+        "13"
+      ]
+    },
+    "BOOST_ACT_OUT": {
+      "ECU_CONN_B": [
+        "21"
+      ],
+      "TURBO_CONN": [
+        "3"
+      ],
+      "REAR_LOOM_CONN": [
+        "32"
+      ]
+    },
+    "SEN_5V_A1": {
+      "ECU_CONN_B": [
+        "26"
+      ],
+      "BSPD_CONN": [
+        "2"
+      ],
+      "FL_DAMPER_CONN": [
+        "1"
+      ],
+      "FR_DAMPER_CONN": [
+        "1"
+      ],
+      "DASH_BULKHEAD_CONN": [
+        "1",
+        "4"
+      ],
+      "GEAR_POS_CONN": [
+        "1"
+      ],
+      "FUEL_PRES_CONN": [
+        "1"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "1",
+        "10",
+        "13"
+      ],
+      "REAR_LOOM_CONN": [
+        "2",
+        "44",
+        "50",
+        "23"
+      ],
+      "REAR_WHEEL_BULK": [
+        "1",
+        "4"
+      ],
+      "STEERING_ANGLE_SEN_CONN": [
+        "1"
+      ],
+      "UNDERLEGS_BULKHEAD_CONN": [
+        "3",
+        "6",
+        "9"
+      ],
+      "INLET_MANI_PRESSURE_CONN": [
+        "1"
+      ],
+      "THROTTLE_BODY_CONN": [
+        "3"
+      ],
+      "APPS_CONN2": [
+        "1"
+      ],
+      "FRONT_BR_PRES?": [
+        "1"
+      ],
+      "REAR_BR_PRES?": [
+        "1"
+      ],
+      "WHEEL_SPEED_FL_CONN": [
+        "1"
+      ],
+      "WHEEL_SPEED_FR_CONN": [
+        "1"
+      ]
+    },
+    "SEN_5V_A2": {
+      "ECU_CONN_C": [
+        "2"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "4"
+      ],
+      "APPS_CONN1": [
+        "1"
+      ]
+    },
+    "TB_MOTOR+": {
+      "ECU_CONN_C": [
+        "1"
+      ],
+      "THROTTLE_BODY_CONN": [
+        "4"
+      ],
+      "REAR_LOOM_CONN": [
+        "25"
+      ]
+    },
+    "IGNITION_CTRL_OUT": {
+      "ECU_CONN_C": [
+        "4"
+      ],
+      "IGNITION_CONN": [
+        "3"
+      ]
+    },
+    "SEN_5V_B": {
+      "ECU_CONN_C": [
+        "9"
+      ],
+      "GEAR_SHIFT_ACT_PRESSURE_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "13"
+      ]
+    },
+    "GEAR_SHIFT_ACTUATOR_PRESSURE": {
+      "ECU_CONN_C": [
+        "14"
+      ],
+      "GEAR_SHIFT_ACT_PRESSURE_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "15"
+      ]
+    },
+    "TPS_TRACKING_VOLTAGE": {
+      "ECU_CONN_C": [
+        "17"
+      ],
+      "THROTTLE_BODY_CONN": [
+        "6"
+      ],
+      "REAR_LOOM_CONN": [
+        "29"
+      ]
+    },
+    "TB_MOTOR-": {
+      "ECU_CONN_C": [
+        "18"
+      ],
+      "THROTTLE_BODY_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "19"
+      ]
+    },
+    "INJECTOR_CTRL_OUT": {
+      "ECU_CONN_C": [
+        "23"
+      ],
+      "INJECTOR_CONN": [
+        "3"
+      ]
+    },
+    "FUEL_PRES_SEN": {
+      "ECU_CONN_C": [
+        "25"
+      ],
+      "FUEL_PRES_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "16"
+      ]
+    },
+    "GEAR_SHIFT_UP_CTRL": {
+      "ECU_CONN_C": [
+        "32"
+      ],
+      "GEAR_SHIFT_ACT_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "36"
+      ]
+    },
+    "GEAR_SHIFT_DOWN_CTRL": {
+      "ECU_CONN_C": [
+        "33"
+      ],
+      "GEAR_SHIFT_ACT_CONN": [
+        "3"
+      ],
+      "REAR_LOOM_CONN": [
+        "40"
+      ]
+    },
+    "TURBO_ACT_BYP": {
+      "ECU_CONN_C": [
+        "34"
+      ],
+      "TURBO_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "28"
+      ]
+    },
+    "ENGINE_SPEED_IN": {
+      "ECU_CONN_D": [
+        "1"
+      ],
+      "ENGINE_SPEED_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "45"
+      ]
+    },
+    "INLET_AIR_TEMP": {
+      "ECU_CONN_D": [
+        "3"
+      ],
+      "INLET_TEMP_CONN": [
+        "1"
+      ],
+      "REAR_LOOM_CONN": [
+        "5"
+      ]
+    },
+    "CYLINDER_KNOCK": {
+      "ECU_CONN_D": [
+        "7"
+      ],
+      "KNOCK_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "1"
+      ]
+    },
+    "FUEL_COMP_VOLTAGE": {
+      "ECU_CONN_D": [
+        "11"
+      ],
+      "FUEL_COMP_SEN_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "33"
+      ]
+    },
+    "ENGINE_SYNC_CAM_IN": {
+      "ECU_CONN_D": [
+        "14"
+      ],
+      "ENGINE_CAM_SEN_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "39"
+      ]
+    },
+    "SEN_0V_A": {
+      "ECU_CONN_D": [
+        "15"
+      ],
+      "INLET_TEMP_CONN": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "7"
+      ]
+    },
+    "SEN_6V3": {
+      "ECU_CONN_D": [
+        "19"
+      ]
+    },
+    "GEAR_POS_SIG": {
+      "ECU_CONN_D": [
+        "21"
+      ],
+      "GEAR_POS_CONN": [
+        "2"
+      ],
+      "PDM_CONN_B": [
+        "24"
+      ],
+      "REAR_LOOM_CONN": [
+        "4"
+      ]
+    },
+    "INLET_MAN_PRESS_SEN": {
+      "ECU_CONN_D": [
+        "22"
+      ],
+      "REAR_LOOM_CONN": [
+        "46"
+      ],
+      "INLET_MANI_PRESSURE_CONN": [
+        "2"
+      ]
+    },
+    "ECU_ETH_TX_P": {
+      "ECU_CONN_D": [
+        "23"
+      ],
+      "ECU_ETH_CONN": [
+        "1"
+      ]
+    },
+    "ECU_ETH_TX_N": {
+      "ECU_CONN_D": [
+        "24"
+      ],
+      "ECU_ETH_CONN": [
+        "2"
+      ]
+    },
+    "ECU_ETH_RX_P": {
+      "ECU_CONN_D": [
+        "25"
+      ],
+      "ECU_ETH_CONN": [
+        "3"
+      ]
+    },
+    "ECU_ETH_RX_N": {
+      "ECU_CONN_D": [
+        "26"
+      ],
+      "ECU_ETH_CONN": [
+        "4"
+      ]
+    },
+    "VBATT+": {
+      "STARTER_RELAY_CONN": [
+        "3"
+      ]
+    },
+    "LAMBDA_LTC_POWER": {
+      "LAMBDA_SEN_CONN": [
+        "4"
+      ],
+      "PDM_CONN_A": [
+        "11"
+      ],
+      "REAR_LOOM_CONN": [
+        "24"
+      ]
+    },
+    "STARTER_RELAY_CTRL": {
+      "PDM_CONN_A": [
+        "2"
+      ],
+      "STARTER_RELAY_CONN": [
+        "1"
+      ]
+    },
+    "IGNITION_COIL_POWER": {
+      "PDM_CONN_A": [
+        "1",
+        "10"
+      ],
+      "IGNITION_CONN": [
+        "1",
+        "2"
+      ]
+    },
+    "FUEL_PUMP_POWER": {
+      "PDM_CONN_A": [
+        "3",
+        "12"
+      ],
+      "FUEL_PUMP_CONN": [
+        "1",
+        "2"
+      ]
+    },
+    "FUEL_INJECTOR_POWER": {
+      "PDM_CONN_A": [
+        "4"
+      ],
+      "INJECTOR_CONN": [
+        "1",
+        "2"
+      ]
+    },
+    "TRANSPONDER_POWER": {
+      "PDM_CONN_A": [
+        "5"
+      ],
+      "TRANSPONDER_CONN": [
+        "1"
+      ],
+      "UNDERLEGS_BULKHEAD_CONN": [
+        "1"
+      ]
+    },
+    "BRAKE_LIGHT": {
+      "PDM_CONN_A": [
+        "7"
+      ],
+      "BRAKE_LIGHT_CONN": [
+        "2"
+      ],
+      "REAR_WHEEL_BULK": [
+        "13"
+      ]
+    },
+    "THROTTLE_BODY_POTI+": {
+      "PDM_CONN_A": [
+        "13"
+      ]
+    },
+    "COOLING_FAN_POWER": {
+      "PDM_CONN_A": [
+        "15"
+      ],
+      "FAN_CONN": [
+        "2"
+      ],
+      "FAN_CONN?": [
+        "2"
+      ],
+      "REAR_LOOM_CONN": [
+        "49"
+      ]
+    },
+    "REAR_WS_POWER": {
+      "PDM_CONN_A": [
+        "16"
+      ],
+      "REAR_WHEEL_BULK": [
+        "7",
+        "10"
+      ]
+    },
+    "IGNITION_SWITCH_IN": {
+      "PDM_CONN_A": [
+        "27"
+      ],
+      "DASH_BULKHEAD_CONN": [
+        "11"
+      ]
+    },
+    "BSPD_FAULT_n": {
+      "PDM_CONN_B": [
+        "20"
+      ],
+      "BSPD_CONN": [
+        "3"
+      ]
+    },
+    "BRAKE_OT_n": {
+      "PDM_CONN_B": [
+        "21"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "9"
+      ],
+      "BRAKE_OT_CONN": [
+        "1"
+      ],
+      "R2": [
+        "1"
+      ]
+    },
+    "PDM_CAN_N": {
+      "PDM_CONN_B": [
+        "25"
+      ],
+      "PDM_CAN_CONN": [
+        "2"
+      ],
+      "R1": [
+        "1"
+      ]
+    },
+    "PDM_CAN_P": {
+      "PDM_CONN_B": [
+        "26"
+      ],
+      "PDM_CAN_CONN": [
+        "1"
+      ],
+      "R1": [
+        "2"
+      ]
+    },
+    "REAR_BR_PRES": {
+      "PEDALBOX_BULKHEAD_CONN": [
+        "14"
+      ],
+      "ECU_CONN_B": [
+        "11"
+      ],
+      "REAR_BR_PRES?": [
+        "2"
+      ]
+    },
+    "APPS1_VOLTAGE": {
+      "APPS_CONN1": [
+        "2"
+      ],
+      "ECU_CONN_C": [
+        "15"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "5"
+      ]
+    },
+    "APPS2_VOLTAGE": {
+      "APPS_CONN2": [
+        "2"
+      ],
+      "ECU_CONN_B": [
+        "16"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "2"
+      ]
+    },
+    "RL_DAMPER_POT": {
+      "REAR_WHEEL_BULK": [
+        "2"
+      ],
+      "DATA_LOGGER_CONN": [
+        "19"
+      ]
+    },
+    "RR_DAMPER_POT": {
+      "REAR_WHEEL_BULK": [
+        "5"
+      ],
+      "DATA_LOGGER_CONN": [
+        "20"
+      ]
+    },
+    "STEERING_ANGLE": {
+      "STEERING_ANGLE_SEN_CONN": [
+        "2"
+      ],
+      "DATA_LOGGER_CONN": [
+        "3"
+      ],
+      "UNDERLEGS_BULKHEAD_CONN": [
+        "4"
+      ]
+    },
+    "BSPD_BRAKE_SEN": {
+      "BSPD_CONN": [
+        "4"
+      ],
+      "ECU_CONN_B": [
+        "10"
+      ],
+      "PEDALBOX_BULKHEAD_CONN": [
+        "11"
+      ],
+      "FRONT_BR_PRES?": [
+        "2"
+      ]
+    },
+    "IGNITION_SEN_0V": {
+      "ECU_CONN_D": [
+        "16"
+      ],
+      "GEAR_SHIFT_ACT_PRESSURE_CONN": [
+        "3"
+      ],
+      "IGNITION_CONN": [
+        "5"
+      ],
+      "REAR_LOOM_CONN": [
+        "17"
+      ]
+    }
+  },
+  "components": {
+    "BSPD_CONN": {
+      "pins": {
+        "1": {
+          "net": "VBATT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "3": {
+          "net": "BSPD_FAULT_n",
+          "type": "passive"
+        },
+        "4": {
+          "net": "BSPD_BRAKE_SEN",
+          "type": "passive"
+        },
+        "5": {
+          "net": "TPS_VOLTAGE",
+          "type": "passive"
+        },
+        "6": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 6-Pin",
+      "comment": "Header 6"
+    },
+    "FL_DAMPER_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "NetFL_DAMPER_CONN_2",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "FR_DAMPER_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "NetFR_DAMPER_CONN_2",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "STEERING_QUICK_CONN": {
+      "pins": {
+        "1": {
+          "net": "STEERING_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "3": {
+          "net": "CAN_P",
+          "type": "passive"
+        },
+        "4": {
+          "net": "CAN_N",
+          "type": "passive"
+        },
+        "5": {
+          "net": "DRIVER_SWITCH_1",
+          "type": "passive"
+        },
+        "6": {
+          "net": "DRIVER_SWITCH_2",
+          "type": "passive"
+        },
+        "7": {
+          "net": "DRIVER_SWITCH_3",
+          "type": "passive"
+        },
+        "8": {
+          "net": "DRIVER_SWITCH_4",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 8-Pin",
+      "comment": "Header 8"
+    },
+    "P?": {
+      "pins": {
+        "1": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "",
+          "type": "passive"
+        },
+        "4": {
+          "net": "CAN_N",
+          "type": "passive"
+        },
+        "5": {
+          "net": "CAN_P",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 5-Pin",
+      "comment": "Header 5"
+    },
+    "KILL_SWITCH_CONN": {
+      "pins": {
+        "1": {
+          "net": "KILL_SWITCH_IN",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "DASH_BULKHEAD_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "FL_DAMPER_POT",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "4": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "5": {
+          "net": "FR_DAMPER_POT",
+          "type": "passive"
+        },
+        "6": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "7": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "8": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "9": {
+          "net": "KILL_SWITCH_IN",
+          "type": "passive"
+        },
+        "10": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "11": {
+          "net": "IGNITION_SWITCH_IN",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 12-Pin",
+      "comment": "Header 12"
+    },
+    "STEERING_BULKHEAD_CONN": {
+      "pins": {
+        "1": {
+          "net": "STEERING_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "3": {
+          "net": "CAN_P",
+          "type": "passive"
+        },
+        "4": {
+          "net": "CAN_N",
+          "type": "passive"
+        },
+        "5": {
+          "net": "DRIVER_SWITCH_1",
+          "type": "passive"
+        },
+        "6": {
+          "net": "DRIVER_SWITCH_2",
+          "type": "passive"
+        },
+        "7": {
+          "net": "DRIVER_SWITCH_3",
+          "type": "passive"
+        },
+        "8": {
+          "net": "DRIVER_SWITCH_4",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 8-Pin",
+      "comment": "Header 8"
+    },
+    "DATA_LOGGER_CONN": {
+      "pins": {
+        "1": {
+          "net": "",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "STEERING_ANGLE",
+          "type": "passive"
+        },
+        "4": {
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "net": "",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "8": {
+          "net": "DATA_LOGGER_VBATT",
+          "type": "passive"
+        },
+        "9": {
+          "net": "",
+          "type": "passive"
+        },
+        "10": {
+          "net": "",
+          "type": "passive"
+        },
+        "11": {
+          "net": "",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "",
+          "type": "passive"
+        },
+        "14": {
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "net": "",
+          "type": "passive"
+        },
+        "17": {
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "net": "",
+          "type": "passive"
+        },
+        "19": {
+          "net": "RL_DAMPER_POT",
+          "type": "passive"
+        },
+        "20": {
+          "net": "RR_DAMPER_POT",
+          "type": "passive"
+        },
+        "21": {
+          "net": "FR_DAMPER_POT",
+          "type": "passive"
+        },
+        "22": {
+          "net": "FL_DAMPER_POT",
+          "type": "passive"
+        },
+        "23": {
+          "net": "",
+          "type": "passive"
+        },
+        "24": {
+          "net": "",
+          "type": "passive"
+        },
+        "25": {
+          "net": "",
+          "type": "passive"
+        },
+        "26": {
+          "net": "",
+          "type": "passive"
+        },
+        "27": {
+          "net": "",
+          "type": "passive"
+        },
+        "28": {
+          "net": "",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "",
+          "type": "passive"
+        },
+        "31": {
+          "net": "",
+          "type": "passive"
+        },
+        "32": {
+          "net": "",
+          "type": "passive"
+        },
+        "33": {
+          "net": "",
+          "type": "passive"
+        },
+        "34": {
+          "net": "",
+          "type": "passive"
+        },
+        "35": {
+          "net": "",
+          "type": "passive"
+        },
+        "36": {
+          "net": "",
+          "type": "passive"
+        },
+        "37": {
+          "net": "",
+          "type": "passive"
+        },
+        "38": {
+          "net": "",
+          "type": "passive"
+        },
+        "39": {
+          "net": "",
+          "type": "passive"
+        },
+        "40": {
+          "net": "",
+          "type": "passive"
+        },
+        "41": {
+          "net": "",
+          "type": "passive"
+        },
+        "42": {
+          "net": "",
+          "type": "passive"
+        },
+        "43": {
+          "net": "",
+          "type": "passive"
+        },
+        "44": {
+          "net": "",
+          "type": "passive"
+        },
+        "45": {
+          "net": "",
+          "type": "passive"
+        },
+        "46": {
+          "net": "",
+          "type": "passive"
+        },
+        "47": {
+          "net": "",
+          "type": "passive"
+        },
+        "48": {
+          "net": "",
+          "type": "passive"
+        },
+        "49": {
+          "net": "",
+          "type": "passive"
+        },
+        "50": {
+          "net": "",
+          "type": "passive"
+        },
+        "51": {
+          "net": "",
+          "type": "passive"
+        },
+        "52": {
+          "net": "",
+          "type": "passive"
+        },
+        "53": {
+          "net": "",
+          "type": "passive"
+        },
+        "54": {
+          "net": "",
+          "type": "passive"
+        },
+        "55": {
+          "net": "",
+          "type": "passive"
+        },
+        "56": {
+          "net": "",
+          "type": "passive"
+        },
+        "57": {
+          "net": "",
+          "type": "passive"
+        },
+        "58": {
+          "net": "",
+          "type": "passive"
+        },
+        "59": {
+          "net": "",
+          "type": "passive"
+        },
+        "60": {
+          "net": "",
+          "type": "passive"
+        },
+        "61": {
+          "net": "",
+          "type": "passive"
+        },
+        "62": {
+          "net": "",
+          "type": "passive"
+        },
+        "63": {
+          "net": "",
+          "type": "passive"
+        },
+        "64": {
+          "net": "",
+          "type": "passive"
+        },
+        "65": {
+          "net": "",
+          "type": "passive"
+        },
+        "66": {
+          "net": "",
+          "type": "passive"
+        },
+        "67": {
+          "net": "DL_ETH_TX_P",
+          "type": "passive"
+        },
+        "68": {
+          "net": "DL_ETH_TX_N",
+          "type": "passive"
+        },
+        "69": {
+          "net": "",
+          "type": "passive"
+        },
+        "70": {
+          "net": "",
+          "type": "passive"
+        },
+        "71": {
+          "net": "",
+          "type": "passive"
+        },
+        "72": {
+          "net": "",
+          "type": "passive"
+        },
+        "73": {
+          "net": "DL_CAN1_N",
+          "type": "passive"
+        },
+        "74": {
+          "net": "DL_CAN1_P",
+          "type": "passive"
+        },
+        "75": {
+          "net": "",
+          "type": "passive"
+        },
+        "76": {
+          "net": "",
+          "type": "passive"
+        },
+        "77": {
+          "net": "DL_ETH_RX_P",
+          "type": "passive"
+        },
+        "78": {
+          "net": "DL_ETH_RX_N",
+          "type": "passive"
+        },
+        "79": {
+          "net": "",
+          "type": "passive"
+        },
+        "80": {
+          "net": "",
+          "type": "passive"
+        },
+        "81": {
+          "name": "MH1",
+          "net": "",
+          "type": "passive"
+        },
+        "82": {
+          "name": "MH2",
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Receptacle Header Assemby",
+      "comment": "Connector 80"
+    },
+    "DATALOGGER_ETH_CONN": {
+      "pins": {
+        "1": {
+          "net": "DL_ETH_TX_P",
+          "type": "passive"
+        },
+        "2": {
+          "net": "DL_ETH_TX_N",
+          "type": "passive"
+        },
+        "3": {
+          "net": "DL_ETH_RX_P",
+          "type": "passive"
+        },
+        "4": {
+          "net": "DL_ETH_RX_N",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 4-Pin",
+      "comment": "Header 4"
+    },
+    "DATALOGGER_CAN_CONN": {
+      "pins": {
+        "1": {
+          "net": "CAN_P",
+          "type": "passive"
+        },
+        "2": {
+          "net": "CAN_N",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "DATA_LOGGER_CAN_CONN": {
+      "pins": {
+        "1": {
+          "net": "DL_CAN1_P",
+          "type": "passive"
+        },
+        "2": {
+          "net": "DL_CAN1_N",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "ECU_CONN_A": {
+      "pins": {
+        "1": {
+          "net": "COOLANT_TEMP",
+          "type": "passive"
+        },
+        "2": {
+          "net": "OIL_PRESSURE_SWITCH",
+          "type": "passive"
+        },
+        "3": {
+          "net": "",
+          "type": "passive"
+        },
+        "4": {
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "net": "",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "net": "",
+          "type": "passive"
+        },
+        "8": {
+          "net": "",
+          "type": "passive"
+        },
+        "9": {
+          "net": "",
+          "type": "passive"
+        },
+        "10": {
+          "net": "SEN_5V_C1",
+          "type": "passive"
+        },
+        "11": {
+          "net": "",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "",
+          "type": "passive"
+        },
+        "14": {
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "net": "",
+          "type": "passive"
+        },
+        "17": {
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "net": "SEN_5V_C2",
+          "type": "passive"
+        },
+        "19": {
+          "net": "SEN_5V_B2",
+          "type": "passive"
+        },
+        "20": {
+          "net": "",
+          "type": "passive"
+        },
+        "21": {
+          "net": "",
+          "type": "passive"
+        },
+        "22": {
+          "net": "",
+          "type": "passive"
+        },
+        "23": {
+          "net": "",
+          "type": "passive"
+        },
+        "24": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "25": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "26": {
+          "net": "SEN_0V_C1",
+          "type": "passive"
+        },
+        "27": {
+          "net": "SEN_0V_C2",
+          "type": "passive"
+        },
+        "28": {
+          "net": "",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "ECU_CAN2_P",
+          "type": "passive"
+        },
+        "31": {
+          "net": "ECU_CAN2_N",
+          "type": "passive"
+        },
+        "32": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "33": {
+          "net": "SEN_0V_B1",
+          "type": "passive"
+        },
+        "34": {
+          "net": "SEN_0V_A1",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Wurth Elektronik",
+      "description": "THT Angled Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 34 pins",
+      "comment": "61303411021"
+    },
+    "ECU_CONN_B": {
+      "pins": {
+        "1": {
+          "net": "",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "WHEEL_SPEED_FL",
+          "type": "passive"
+        },
+        "4": {
+          "net": "WHEEL_SPEED_FR",
+          "type": "passive"
+        },
+        "5": {
+          "net": "WHEEL_SPEED_BL",
+          "type": "passive"
+        },
+        "6": {
+          "net": "WHEEL_SPEED_BR",
+          "type": "passive"
+        },
+        "7": {
+          "net": "",
+          "type": "passive"
+        },
+        "8": {
+          "net": "",
+          "type": "passive"
+        },
+        "9": {
+          "net": "",
+          "type": "passive"
+        },
+        "10": {
+          "net": "BSPD_BRAKE_SEN",
+          "type": "passive"
+        },
+        "11": {
+          "net": "REAR_BR_PRES",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "14": {
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "net": "APPS2_VOLTAGE",
+          "type": "passive"
+        },
+        "17": {
+          "net": "NetECU_CONN_B_17",
+          "type": "passive"
+        },
+        "18": {
+          "net": "NetECU_CONN_B_18",
+          "type": "passive"
+        },
+        "19": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "20": {
+          "net": "",
+          "type": "passive"
+        },
+        "21": {
+          "net": "BOOST_ACT_OUT",
+          "type": "passive"
+        },
+        "22": {
+          "net": "",
+          "type": "passive"
+        },
+        "23": {
+          "net": "",
+          "type": "passive"
+        },
+        "24": {
+          "net": "",
+          "type": "passive"
+        },
+        "25": {
+          "net": "",
+          "type": "passive"
+        },
+        "26": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "27": {
+          "net": "",
+          "type": "passive"
+        },
+        "28": {
+          "net": "",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "",
+          "type": "passive"
+        },
+        "31": {
+          "net": "",
+          "type": "passive"
+        },
+        "32": {
+          "net": "",
+          "type": "passive"
+        },
+        "33": {
+          "net": "",
+          "type": "passive"
+        },
+        "34": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Wurth Elektronik",
+      "description": "THT Angled Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 34 pins",
+      "comment": "61303411021"
+    },
+    "ECU_CONN_C": {
+      "pins": {
+        "1": {
+          "net": "TB_MOTOR+",
+          "type": "passive"
+        },
+        "2": {
+          "net": "SEN_5V_A2",
+          "type": "passive"
+        },
+        "3": {
+          "net": "",
+          "type": "passive"
+        },
+        "4": {
+          "net": "IGNITION_CTRL_OUT",
+          "type": "passive"
+        },
+        "5": {
+          "net": "",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "net": "",
+          "type": "passive"
+        },
+        "8": {
+          "net": "",
+          "type": "passive"
+        },
+        "9": {
+          "net": "SEN_5V_B",
+          "type": "passive"
+        },
+        "10": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "11": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "",
+          "type": "passive"
+        },
+        "14": {
+          "net": "GEAR_SHIFT_ACTUATOR_PRESSURE",
+          "type": "passive"
+        },
+        "15": {
+          "net": "APPS1_VOLTAGE",
+          "type": "passive"
+        },
+        "16": {
+          "net": "TPS_VOLTAGE",
+          "type": "passive"
+        },
+        "17": {
+          "net": "TPS_TRACKING_VOLTAGE",
+          "type": "passive"
+        },
+        "18": {
+          "net": "TB_MOTOR-",
+          "type": "passive"
+        },
+        "19": {
+          "net": "",
+          "type": "passive"
+        },
+        "20": {
+          "net": "",
+          "type": "passive"
+        },
+        "21": {
+          "net": "",
+          "type": "passive"
+        },
+        "22": {
+          "net": "",
+          "type": "passive"
+        },
+        "23": {
+          "net": "INJECTOR_CTRL_OUT",
+          "type": "passive"
+        },
+        "24": {
+          "net": "",
+          "type": "passive"
+        },
+        "25": {
+          "net": "FUEL_PRES_SEN",
+          "type": "passive"
+        },
+        "26": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "27": {
+          "net": "",
+          "type": "passive"
+        },
+        "28": {
+          "net": "",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "",
+          "type": "passive"
+        },
+        "31": {
+          "net": "",
+          "type": "passive"
+        },
+        "32": {
+          "net": "GEAR_SHIFT_UP_CTRL",
+          "type": "passive"
+        },
+        "33": {
+          "net": "GEAR_SHIFT_DOWN_CTRL",
+          "type": "passive"
+        },
+        "34": {
+          "net": "TURBO_ACT_BYP",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Wurth Elektronik",
+      "description": "THT Angled Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 34 pins",
+      "comment": "61303411021"
+    },
+    "ECU_CONN_D": {
+      "pins": {
+        "1": {
+          "net": "ENGINE_SPEED_IN",
+          "type": "passive"
+        },
+        "2": {
+          "net": "DRIVER_SWITCH_1",
+          "type": "passive"
+        },
+        "3": {
+          "net": "INLET_AIR_TEMP",
+          "type": "passive"
+        },
+        "4": {
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "net": "",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "net": "CYLINDER_KNOCK",
+          "type": "passive"
+        },
+        "8": {
+          "net": "DRIVER_SWITCH_2",
+          "type": "passive"
+        },
+        "9": {
+          "net": "DRIVER_SWITCH_3",
+          "type": "passive"
+        },
+        "10": {
+          "net": "DRIVER_SWITCH_4",
+          "type": "passive"
+        },
+        "11": {
+          "net": "FUEL_COMP_VOLTAGE",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "",
+          "type": "passive"
+        },
+        "14": {
+          "net": "ENGINE_SYNC_CAM_IN",
+          "type": "passive"
+        },
+        "15": {
+          "net": "SEN_0V_A",
+          "type": "passive"
+        },
+        "16": {
+          "net": "IGNITION_SEN_0V",
+          "type": "passive"
+        },
+        "17": {
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "net": "",
+          "type": "passive"
+        },
+        "19": {
+          "net": "SEN_6V3",
+          "type": "passive"
+        },
+        "20": {
+          "net": "",
+          "type": "passive"
+        },
+        "21": {
+          "net": "GEAR_POS_SIG",
+          "type": "passive"
+        },
+        "22": {
+          "net": "INLET_MAN_PRESS_SEN",
+          "type": "passive"
+        },
+        "23": {
+          "net": "ECU_ETH_TX_P",
+          "type": "passive"
+        },
+        "24": {
+          "net": "ECU_ETH_TX_N",
+          "type": "passive"
+        },
+        "25": {
+          "net": "ECU_ETH_RX_P",
+          "type": "passive"
+        },
+        "26": {
+          "net": "ECU_ETH_RX_N",
+          "type": "passive"
+        },
+        "27": {
+          "net": "",
+          "type": "passive"
+        },
+        "28": {
+          "net": "",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "",
+          "type": "passive"
+        },
+        "31": {
+          "net": "",
+          "type": "passive"
+        },
+        "32": {
+          "net": "",
+          "type": "passive"
+        },
+        "33": {
+          "net": "",
+          "type": "passive"
+        },
+        "34": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Wurth Elektronik",
+      "description": "THT Angled Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 34 pins",
+      "comment": "61303411021"
+    },
+    "ECU_ETH_CONN": {
+      "pins": {
+        "1": {
+          "net": "ECU_ETH_TX_P",
+          "type": "passive"
+        },
+        "2": {
+          "net": "ECU_ETH_TX_N",
+          "type": "passive"
+        },
+        "3": {
+          "net": "ECU_ETH_RX_P",
+          "type": "passive"
+        },
+        "4": {
+          "net": "ECU_ETH_RX_N",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 4-Pin",
+      "comment": "Header 4"
+    },
+    "ECU_CAN_CONNECTOR": {
+      "pins": {
+        "1": {
+          "net": "ECU_CAN2_P",
+          "type": "passive"
+        },
+        "2": {
+          "net": "ECU_CAN2_N",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "ECU_CAN_CONNECTOR?": {
+      "pins": {
+        "1": {
+          "net": "CAN_P",
+          "type": "passive"
+        },
+        "2": {
+          "net": "CAN_N",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "INLET_TEMP_CONN": {
+      "pins": {
+        "1": {
+          "net": "INLET_AIR_TEMP",
+          "type": "passive"
+        },
+        "2": {
+          "net": "SEN_0V_A",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "COOLANT_TEMP_CONN": {
+      "pins": {
+        "1": {
+          "net": "COOLANT_TEMP",
+          "type": "passive"
+        },
+        "2": {
+          "net": "SEN_0V_C1",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "GEAR_SHIFT_ACT_PRESSURE_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_B",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GEAR_SHIFT_ACTUATOR_PRESSURE",
+          "type": "passive"
+        },
+        "3": {
+          "net": "IGNITION_SEN_0V",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "ENGINE_SPEED_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_C2",
+          "type": "passive"
+        },
+        "2": {
+          "net": "ENGINE_SPEED_IN",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "ENGINE_CAM_SEN_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_B2",
+          "type": "passive"
+        },
+        "2": {
+          "net": "ENGINE_SYNC_CAM_IN",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "INLET_MANI_PRESSURE_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "INLET_MAN_PRESS_SEN",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "FUEL_COMP_SEN_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_C1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "FUEL_COMP_VOLTAGE",
+          "type": "passive"
+        },
+        "3": {
+          "net": "SEN_0V_B1",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "THROTTLE_BODY_CONN": {
+      "pins": {
+        "1": {
+          "net": "TB_MOTOR-",
+          "type": "passive"
+        },
+        "2": {
+          "net": "SEN_0V_C2",
+          "type": "passive"
+        },
+        "3": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "4": {
+          "net": "TB_MOTOR+",
+          "type": "passive"
+        },
+        "5": {
+          "net": "TPS_VOLTAGE",
+          "type": "passive"
+        },
+        "6": {
+          "net": "TPS_TRACKING_VOLTAGE",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 6-Pin",
+      "comment": "Header 6"
+    },
+    "RL_DAMP_CONN": {
+      "pins": {
+        "1": {
+          "net": "NetRL_DAMP_CONN_1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "NetRL_DAMP_CONN_2",
+          "type": "passive"
+        },
+        "3": {
+          "net": "NetRL_DAMP_CONN_3",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "RR_DAMP_CONN": {
+      "pins": {
+        "1": {
+          "net": "NetRR_DAMP_CONN_1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "NetRR_DAMP_CONN_2",
+          "type": "passive"
+        },
+        "3": {
+          "net": "NetRR_DAMP_CONN_3",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "WHEEL_SPEED_BL_CONN": {
+      "pins": {
+        "1": {
+          "net": "VBATT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "WHEEL_SPEED_BL",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "WHEEL_SPEED_BR_CONN": {
+      "pins": {
+        "1": {
+          "net": "VBATT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "WHEEL_SPEED_BR",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "STARTER_RELAY_CONN": {
+      "pins": {
+        "1": {
+          "net": "STARTER_RELAY_CTRL",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "VBATT+",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "GEAR_SHIFT_ACT_CONN": {
+      "pins": {
+        "1": {
+          "net": "GEAR_SHIFT_UP_CTRL",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "3": {
+          "net": "GEAR_SHIFT_DOWN_CTRL",
+          "type": "passive"
+        },
+        "4": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 4-Pin",
+      "comment": "Header 4"
+    },
+    "IGNITION_CONN": {
+      "pins": {
+        "1": {
+          "net": "IGNITION_COIL_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "IGNITION_COIL_POWER",
+          "type": "passive"
+        },
+        "3": {
+          "net": "IGNITION_CTRL_OUT",
+          "type": "passive"
+        },
+        "4": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "5": {
+          "net": "IGNITION_SEN_0V",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 6-Pin",
+      "comment": "Header 6"
+    },
+    "TURBO_CONN": {
+      "pins": {
+        "1": {
+          "net": "TURBO_ACT_BYP",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "3": {
+          "net": "BOOST_ACT_OUT",
+          "type": "passive"
+        },
+        "4": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 4-Pin",
+      "comment": "Header 4"
+    },
+    "FUEL_PUMP_CONN": {
+      "pins": {
+        "1": {
+          "net": "FUEL_PUMP_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "FUEL_PUMP_POWER",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "4": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 4-Pin",
+      "comment": "Header 4"
+    },
+    "INJECTOR_CONN": {
+      "pins": {
+        "1": {
+          "net": "FUEL_INJECTOR_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "FUEL_INJECTOR_POWER",
+          "type": "passive"
+        },
+        "3": {
+          "net": "INJECTOR_CTRL_OUT",
+          "type": "passive"
+        },
+        "4": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "5": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 6-Pin",
+      "comment": "Header 6"
+    },
+    "BRAKE_LIGHT_CONN": {
+      "pins": {
+        "1": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "BRAKE_LIGHT",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "KNOCK_CONN": {
+      "pins": {
+        "1": {
+          "net": "",
+          "type": "passive"
+        },
+        "2": {
+          "net": "CYLINDER_KNOCK",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "GEAR_POS_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "GEAR_POS_SIG",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "FAN_CONN": {
+      "pins": {
+        "1": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "COOLING_FAN_POWER",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "FAN_CONN?": {
+      "pins": {
+        "1": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "COOLING_FAN_POWER",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "FUEL_PRES_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "FUEL_PRES_SEN",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "LAMBDA_SEN_CONN": {
+      "pins": {
+        "1": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "2": {
+          "net": "CAN_N",
+          "type": "passive"
+        },
+        "3": {
+          "net": "CAN_P",
+          "type": "passive"
+        },
+        "4": {
+          "net": "LAMBDA_LTC_POWER",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 4-Pin",
+      "comment": "Header 4"
+    },
+    "OIL_PRESSURE_CONN": {
+      "pins": {
+        "1": {
+          "net": "OIL_PRESSURE_SWITCH",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "PDM_CONN_A": {
+      "pins": {
+        "1": {
+          "net": "IGNITION_COIL_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "STARTER_RELAY_CTRL",
+          "type": "passive"
+        },
+        "3": {
+          "net": "FUEL_PUMP_POWER",
+          "type": "passive"
+        },
+        "4": {
+          "net": "FUEL_INJECTOR_POWER",
+          "type": "passive"
+        },
+        "5": {
+          "net": "TRANSPONDER_POWER",
+          "type": "passive"
+        },
+        "6": {
+          "net": "NetPDM_CONN_A_6",
+          "type": "passive"
+        },
+        "7": {
+          "net": "BRAKE_LIGHT",
+          "type": "passive"
+        },
+        "8": {
+          "net": "STEERING_POWER",
+          "type": "passive"
+        },
+        "9": {
+          "net": "DATA_LOGGER_VBATT",
+          "type": "passive"
+        },
+        "10": {
+          "net": "IGNITION_COIL_POWER",
+          "type": "passive"
+        },
+        "11": {
+          "net": "LAMBDA_LTC_POWER",
+          "type": "passive"
+        },
+        "12": {
+          "net": "FUEL_PUMP_POWER",
+          "type": "passive"
+        },
+        "13": {
+          "net": "THROTTLE_BODY_POTI+",
+          "type": "passive"
+        },
+        "14": {
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "net": "COOLING_FAN_POWER",
+          "type": "passive"
+        },
+        "16": {
+          "net": "REAR_WS_POWER",
+          "type": "passive"
+        },
+        "17": {
+          "net": "DATA_LOGGER_VBATT",
+          "type": "passive"
+        },
+        "18": {
+          "net": "",
+          "type": "passive"
+        },
+        "19": {
+          "net": "KILL_SWITCH_IN",
+          "type": "passive"
+        },
+        "20": {
+          "net": "",
+          "type": "passive"
+        },
+        "21": {
+          "net": "",
+          "type": "passive"
+        },
+        "22": {
+          "net": "",
+          "type": "passive"
+        },
+        "23": {
+          "net": "",
+          "type": "passive"
+        },
+        "24": {
+          "net": "",
+          "type": "passive"
+        },
+        "25": {
+          "net": "",
+          "type": "passive"
+        },
+        "26": {
+          "net": "",
+          "type": "passive"
+        },
+        "27": {
+          "net": "IGNITION_SWITCH_IN",
+          "type": "passive"
+        },
+        "28": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "",
+          "type": "passive"
+        },
+        "31": {
+          "net": "",
+          "type": "passive"
+        },
+        "32": {
+          "net": "",
+          "type": "passive"
+        },
+        "33": {
+          "net": "",
+          "type": "passive"
+        },
+        "34": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Wurth Elektronik",
+      "description": "THT Angled Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 34 pins",
+      "comment": "61303411021"
+    },
+    "PDM_CONN_B": {
+      "pins": {
+        "1": {
+          "net": "",
+          "type": "passive"
+        },
+        "2": {
+          "net": "",
+          "type": "passive"
+        },
+        "3": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "4": {
+          "net": "",
+          "type": "passive"
+        },
+        "5": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "6": {
+          "net": "",
+          "type": "passive"
+        },
+        "7": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "8": {
+          "net": "",
+          "type": "passive"
+        },
+        "9": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "10": {
+          "net": "",
+          "type": "passive"
+        },
+        "11": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "ECU_VBATT",
+          "type": "passive"
+        },
+        "14": {
+          "net": "",
+          "type": "passive"
+        },
+        "15": {
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "net": "",
+          "type": "passive"
+        },
+        "17": {
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "net": "",
+          "type": "passive"
+        },
+        "19": {
+          "net": "",
+          "type": "passive"
+        },
+        "20": {
+          "net": "BSPD_FAULT_n",
+          "type": "passive"
+        },
+        "21": {
+          "net": "BRAKE_OT_n",
+          "type": "passive"
+        },
+        "22": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "23": {
+          "net": "",
+          "type": "passive"
+        },
+        "24": {
+          "net": "GEAR_POS_SIG",
+          "type": "passive"
+        },
+        "25": {
+          "net": "PDM_CAN_N",
+          "type": "passive"
+        },
+        "26": {
+          "net": "PDM_CAN_P",
+          "type": "passive"
+        },
+        "27": {
+          "net": "",
+          "type": "passive"
+        },
+        "28": {
+          "net": "",
+          "type": "passive"
+        },
+        "29": {
+          "net": "",
+          "type": "passive"
+        },
+        "30": {
+          "net": "",
+          "type": "passive"
+        },
+        "31": {
+          "net": "",
+          "type": "passive"
+        },
+        "32": {
+          "net": "",
+          "type": "passive"
+        },
+        "33": {
+          "net": "",
+          "type": "passive"
+        },
+        "34": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Wurth Elektronik",
+      "description": "THT Angled Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 34 pins",
+      "comment": "61303411021"
+    },
+    "PDM_CAN_CONN": {
+      "pins": {
+        "1": {
+          "net": "PDM_CAN_P",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_N",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "R1": {
+      "pins": {
+        "1": {
+          "net": "PDM_CAN_N",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_P",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Panasonic",
+      "comment": "100 Ohm"
+    },
+    "PEDALBOX_BULKHEAD_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "APPS2_VOLTAGE",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "4": {
+          "net": "SEN_5V_A2",
+          "type": "passive"
+        },
+        "5": {
+          "net": "APPS1_VOLTAGE",
+          "type": "passive"
+        },
+        "6": {
+          "net": "SEN_0V_A1",
+          "type": "passive"
+        },
+        "7": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "8": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "9": {
+          "net": "BRAKE_OT_n",
+          "type": "passive"
+        },
+        "10": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "11": {
+          "net": "BSPD_BRAKE_SEN",
+          "type": "passive"
+        },
+        "12": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "13": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "14": {
+          "net": "REAR_BR_PRES",
+          "type": "passive"
+        },
+        "15": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "16": {
+          "net": "",
+          "type": "passive"
+        },
+        "17": {
+          "net": "",
+          "type": "passive"
+        },
+        "18": {
+          "net": "",
+          "type": "passive"
+        },
+        "19": {
+          "net": "",
+          "type": "passive"
+        },
+        "20": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 20-Pin",
+      "comment": "Header 20"
+    },
+    "APPS_CONN1": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A2",
+          "type": "passive"
+        },
+        "2": {
+          "net": "APPS1_VOLTAGE",
+          "type": "passive"
+        },
+        "3": {
+          "net": "SEN_0V_A1",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "BRAKE_OT_CONN": {
+      "pins": {
+        "1": {
+          "net": "BRAKE_OT_n",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "R2": {
+      "pins": {
+        "1": {
+          "net": "BRAKE_OT_n",
+          "type": "passive"
+        },
+        "2": {
+          "net": "VBATT",
+          "type": "passive"
+        }
+      },
+      "manufacturer": "Vishay Dale",
+      "comment": "10K"
+    },
+    "APPS_CONN2": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "APPS2_VOLTAGE",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "FRONT_BR_PRES?": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "BSPD_BRAKE_SEN",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "REAR_BR_PRES?": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "REAR_BR_PRES",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "REAR_LOOM_CONN": {
+      "pins": {
+        "1": {
+          "net": "CYLINDER_KNOCK",
+          "type": "passive"
+        },
+        "2": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "3": {
+          "net": "OIL_PRESSURE_SWITCH",
+          "type": "passive"
+        },
+        "4": {
+          "net": "GEAR_POS_SIG",
+          "type": "passive"
+        },
+        "5": {
+          "net": "INLET_AIR_TEMP",
+          "type": "passive"
+        },
+        "6": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "7": {
+          "net": "SEN_0V_A",
+          "type": "passive"
+        },
+        "8": {
+          "net": "",
+          "type": "passive"
+        },
+        "9": {
+          "net": "COOLANT_TEMP",
+          "type": "passive"
+        },
+        "10": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "11": {
+          "net": "SEN_0V_C1",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        },
+        "13": {
+          "net": "SEN_5V_B",
+          "type": "passive"
+        },
+        "14": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "15": {
+          "net": "GEAR_SHIFT_ACTUATOR_PRESSURE",
+          "type": "passive"
+        },
+        "16": {
+          "net": "FUEL_PRES_SEN",
+          "type": "passive"
+        },
+        "17": {
+          "net": "IGNITION_SEN_0V",
+          "type": "passive"
+        },
+        "18": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "19": {
+          "net": "TB_MOTOR-",
+          "type": "passive"
+        },
+        "20": {
+          "net": "CAN_P",
+          "type": "passive"
+        },
+        "21": {
+          "net": "SEN_0V_C2",
+          "type": "passive"
+        },
+        "22": {
+          "net": "CAN_N",
+          "type": "passive"
+        },
+        "23": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "24": {
+          "net": "LAMBDA_LTC_POWER",
+          "type": "passive"
+        },
+        "25": {
+          "net": "TB_MOTOR+",
+          "type": "passive"
+        },
+        "26": {
+          "net": "",
+          "type": "passive"
+        },
+        "27": {
+          "net": "TPS_VOLTAGE",
+          "type": "passive"
+        },
+        "28": {
+          "net": "TURBO_ACT_BYP",
+          "type": "passive"
+        },
+        "29": {
+          "net": "TPS_TRACKING_VOLTAGE",
+          "type": "passive"
+        },
+        "30": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "31": {
+          "net": "SEN_5V_C1",
+          "type": "passive"
+        },
+        "32": {
+          "net": "BOOST_ACT_OUT",
+          "type": "passive"
+        },
+        "33": {
+          "net": "FUEL_COMP_VOLTAGE",
+          "type": "passive"
+        },
+        "34": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "35": {
+          "net": "SEN_0V_B1",
+          "type": "passive"
+        },
+        "36": {
+          "net": "GEAR_SHIFT_UP_CTRL",
+          "type": "passive"
+        },
+        "37": {
+          "net": "SEN_5V_B2",
+          "type": "passive"
+        },
+        "38": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "39": {
+          "net": "ENGINE_SYNC_CAM_IN",
+          "type": "passive"
+        },
+        "40": {
+          "net": "GEAR_SHIFT_DOWN_CTRL",
+          "type": "passive"
+        },
+        "41": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "42": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "43": {
+          "net": "SEN_5V_C2",
+          "type": "passive"
+        },
+        "44": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "45": {
+          "net": "ENGINE_SPEED_IN",
+          "type": "passive"
+        },
+        "46": {
+          "net": "INLET_MAN_PRESS_SEN",
+          "type": "passive"
+        },
+        "47": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "48": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "49": {
+          "net": "COOLING_FAN_POWER",
+          "type": "passive"
+        },
+        "50": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 25-Pin, Dual row, Right Angle",
+      "comment": "Header 25X2H"
+    },
+    "REAR_WHEEL_BULK": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "RL_DAMPER_POT",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "4": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "5": {
+          "net": "RR_DAMPER_POT",
+          "type": "passive"
+        },
+        "6": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "7": {
+          "net": "REAR_WS_POWER",
+          "type": "passive"
+        },
+        "8": {
+          "net": "WHEEL_SPEED_BL",
+          "type": "passive"
+        },
+        "9": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "10": {
+          "net": "REAR_WS_POWER",
+          "type": "passive"
+        },
+        "11": {
+          "net": "WHEEL_SPEED_BR",
+          "type": "passive"
+        },
+        "12": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "13": {
+          "net": "BRAKE_LIGHT",
+          "type": "passive"
+        },
+        "14": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "15": {
+          "net": "",
+          "type": "passive"
+        },
+        "16": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 16-Pin",
+      "comment": "Header 16"
+    },
+    "TRANSPONDER_CONN": {
+      "pins": {
+        "1": {
+          "net": "TRANSPONDER_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 2-Pin",
+      "comment": "Header 2"
+    },
+    "WHEEL_SPEED_FL_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "WHEEL_SPEED_FL",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "WHEEL_SPEED_FR_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "WHEEL_SPEED_FR",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "STEERING_ANGLE_SEN_CONN": {
+      "pins": {
+        "1": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "2": {
+          "net": "STEERING_ANGLE",
+          "type": "passive"
+        },
+        "3": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 3-Pin",
+      "comment": "Header 3"
+    },
+    "UNDERLEGS_BULKHEAD_CONN": {
+      "pins": {
+        "1": {
+          "net": "TRANSPONDER_POWER",
+          "type": "passive"
+        },
+        "2": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "3": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "4": {
+          "net": "STEERING_ANGLE",
+          "type": "passive"
+        },
+        "5": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "6": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "7": {
+          "net": "WHEEL_SPEED_FL",
+          "type": "passive"
+        },
+        "8": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "9": {
+          "net": "SEN_5V_A1",
+          "type": "passive"
+        },
+        "10": {
+          "net": "WHEEL_SPEED_FR",
+          "type": "passive"
+        },
+        "11": {
+          "net": "PDM_CAN_GND",
+          "type": "passive"
+        },
+        "12": {
+          "net": "",
+          "type": "passive"
+        }
+      },
+      "description": "Header, 12-Pin",
+      "comment": "Header 12"
+    }
+  },
+  "netProperties": {
+    "DL_CAN1_P": {
+      "DIFFERENTIAL_PAIR": "DL_CAN1"
+    },
+    "DL_CAN1_N": {
+      "DIFFERENTIAL_PAIR": "DL_CAN1"
+    },
+    "ECU_CAN2_P": {
+      "DIFFERENTIAL_PAIR": "ECU_CAN2"
+    },
+    "ECU_CAN2_N": {
+      "DIFFERENTIAL_PAIR": "ECU_CAN2"
+    },
+    "PDM_CAN_P": {
+      "DIFFERENTIAL_PAIR": "PDM_CAN"
+    },
+    "PDM_CAN_N": {
+      "DIFFERENTIAL_PAIR": "PDM_CAN"
+    }
+  }
+}

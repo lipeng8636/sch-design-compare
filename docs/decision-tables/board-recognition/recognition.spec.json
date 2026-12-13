@@ -1,0 +1,48 @@
+{
+  "name": "recognition",
+  "assumes": [
+    "a regular file found by list_boards' walk, outside node_modules and dot directories",
+    "its first 4096 bytes could be read, and the whole file when it is a .pcbdoc compound file",
+    "an archive is judged by what it holds: list_boards reads a tar stream only as far as its files show that, and a zip whole",
+    "a folder that holds matrix/matrix is listed as ODB++ before any file in it is looked at; the table covers files"
+  ],
+  "dimensions": {
+    "extension": [
+      "brd",
+      "BRD",
+      "xml",
+      "XML",
+      "pcbdoc",
+      "PcbDoc",
+      "kicad_pcb",
+      "KICAD_PCB",
+      "board.json",
+      "BOARD.JSON",
+      "zip",
+      "ZIP",
+      "tgz",
+      "tar.gz",
+      "tar",
+      "other"
+    ],
+    "content": [
+      "allegro_magic",
+      "ipc2581_root",
+      "eagle_xml",
+      "eagle_binary",
+      "kicad_legacy_text",
+      "empty",
+      "altium_board",
+      "altium_other_compound",
+      "altium_ascii",
+      "kicad_board",
+      "git_lfs_pointer",
+      "universal_board",
+      "odb_zip",
+      "odb_tgz",
+      "odb_tar",
+      "other_zip",
+      "other_gzip"
+    ]
+  }
+}

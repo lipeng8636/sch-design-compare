@@ -1,0 +1,120 @@
+{
+  "name": "recognition",
+  "rules": [
+    {
+      "when": {
+        "extension": [
+          "board.json",
+          "BOARD.JSON"
+        ],
+        "content": [
+          "universal_board"
+        ]
+      },
+      "outcome": "Universal Board",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "extension": [
+          "brd",
+          "BRD"
+        ],
+        "content": [
+          "allegro_magic"
+        ]
+      },
+      "outcome": "Cadence Allegro",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "extension": [
+          "kicad_pcb",
+          "KICAD_PCB"
+        ],
+        "content": [
+          "kicad_board"
+        ]
+      },
+      "outcome": "KiCad",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "extension": [
+          "pcbdoc",
+          "PcbDoc"
+        ],
+        "content": [
+          "altium_board"
+        ]
+      },
+      "outcome": "Altium Designer",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "extension": [
+          "xml",
+          "XML"
+        ],
+        "content": [
+          "ipc2581_root"
+        ]
+      },
+      "outcome": "IPC-2581",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "extension": [
+          "zip",
+          "ZIP"
+        ],
+        "content": [
+          "odb_zip"
+        ]
+      },
+      "outcome": "ODB++",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "extension": [
+          "tgz",
+          "tar.gz"
+        ],
+        "content": [
+          "odb_tgz"
+        ]
+      },
+      "outcome": "ODB++",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "extension": [
+          "tar"
+        ],
+        "content": [
+          "odb_tar"
+        ]
+      },
+      "outcome": "ODB++",
+      "next": "",
+      "cells": 1
+    }
+  ],
+  "default": {
+    "outcome": "not listed",
+    "next": ""
+  }
+}

@@ -1,0 +1,243 @@
+/**
+ * Altium design discovery module.
+ * Finds Altium Designer projects (.PrjPcb) and their schematic files (.SchDoc).
+ */
+
+import {
+  listDir,
+  nodeFileReader,
+  readPrefix,
+  readText,
+  type FileReader,
+  skipsFolder,
+} from "../context.js";
+import type { DiscoverDesignsOptions } from "../../types.js";
+import path from "path";
+import { splitLines } from "./lines.js";
+
+const ALTIUM_EXTENSIONS = [".prjpcb", ".schdoc"] as const;
+
+/**
+ * Altium-specific discovered design with schematic document paths.
+ */
+export interface AltiumDiscoveredDesign {
+  name: string;
+  sourcePath: string;
+  format: "altium";
+  schdocPaths: string[];
+  error?: string;
+}
+const OLE_MAGIC = Buffer.from([0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1]);
+
+/**
+ * Check if a file is an OLE-format SchDoc file.
+ */
+const isOleSchDoc = async (files: FileReader, filePath: string): Promise<boolean> => {
+  try {
+    const prefix = await readPrefix(files, filePath, OLE_MAGIC.length);
+    return prefix.length === OLE_MAGIC.length && OLE_MAGIC.equals(prefix);
+  } catch {
+    return false;
+  }
+};
+
+/**
+ * Read SchDoc paths from an Altium project file.
+ * Returns absolute paths to valid SchDoc files.
+ */
+const readProjectSchDocs = async (files: FileReader, projectPath: string): Promise<string[]> => {
+  let content: string;
+  try {
+    content = await readText(files, projectPath);
+  } catch {
+    return [];
+  }
+
+  const projectDir = path.dirname(projectPath);
+  const schdocs = new Set<string>();
+
+  for (const line of splitLines(content)) {
+    const match = line.match(/^\s*DocumentPath=(.+)$/i);
+    if (!match) continue;
+
+    const rawPath = match[1].trim();
+    if (!rawPath) continue;
+
+    const trimmed = rawPath.replace(/^"+|"+$/g, "");
+    const pathPart = trimmed.split("|")[0]?.trim();
+    if (!pathPart) continue;
+
+    const normalized = pathPart.replace(/\\/g, "/");
+    if (!normalized.toLowerCase().endsWith(".schdoc")) {
+      continue;
+    }
+
+    // Skip absolute paths from the project file
+    if (path.win32.isAbsolute(normalized) || path.posix.isAbsolute(normalized)) {
+      continue;
+    }
+
+    // Resolve to absolute path
+    const absolutePath = path.resolve(projectDir, normalized);
+
+    if (await isOleSchDoc(files, absolutePath)) {
+      schdocs.add(absolutePath);
+    }
+  }
+
+  return Array.from(schdocs.values()).sort((a, b) => a.localeCompare(b));
+};
+
+/**
+ * Walk directory tree to find Altium-related files.
+ *
+ * @param rootDir - Root directory to search
+ * @param maxDepth - Maximum recursion depth (0 = root only). Omit for unlimited.
+ */
+const walkForAltiumFiles = async (
+  files: FileReader,
+  rootDir: string,
+  maxDepth?: number
+): Promise<{ projects: string[]; schdocs: string[] }> => {
+  const projects: string[] = [];
+  const schdocs: string[] = [];
+
+  const walk = async (currentDir: string, depth: number): Promise<void> => {
+    let entries;
+    try {
+      entries = await listDir(files, currentDir);
+    } catch (error) {
+      if (skipsFolder(error, depth)) return;
+      throw error;
+    }
+
+    for (const entry of entries) {
+      // macOS writes AppleDouble sidecars (`._name`) beside real files on network
+      // volumes (NFS/SMB). They are metadata, never designs, whether files or directories.
+      if (entry.name.startsWith("._")) continue;
+
+      const fullPath = path.join(currentDir, entry.name);
+      if (entry.isDirectory()) {
+        if (maxDepth === undefined || depth < maxDepth) {
+          await walk(fullPath, depth + 1);
+        }
+        continue;
+      }
+
+      if (!entry.isFile()) continue;
+
+      const ext = path.extname(entry.name).toLowerCase();
+
+      if (ext === ".prjpcb") {
+        projects.push(fullPath);
+      } else if (ext === ".schdoc") {
+        if (await isOleSchDoc(files, fullPath)) {
+          schdocs.push(fullPath);
+        }
+      }
+    }
+  };
+
+  await walk(rootDir, 0);
+  return { projects, schdocs };
+};
+
+/**
+ * Fallback: find SchDoc files in the project directory if none found in project file.
+ */
+const fallbackProjectSchDocs = (projectDir: string, schdocs: string[]): string[] => {
+  const candidates = schdocs.filter((schdoc) => {
+    const schdocDir = path.dirname(schdoc);
+    return schdocDir === projectDir || schdoc.startsWith(projectDir + path.sep);
+  });
+
+  return candidates.length === 1 ? candidates : [];
+};
+
+/**
+ * Discover Altium designs in a directory.
+ */
+export const discoverAltiumDesigns = async (
+  rootDir: string,
+  options?: DiscoverDesignsOptions
+): Promise<AltiumDiscoveredDesign[]> => {
+  const files = options?.context?.files ?? nodeFileReader;
+  const absoluteRootDir = path.resolve(rootDir);
+  const { projects, schdocs } = await walkForAltiumFiles(files, absoluteRootDir, options?.maxDepth);
+
+  const designs: AltiumDiscoveredDesign[] = [];
+  const claimedSchDocs = new Set<string>();
+
+  for (const projectPath of projects) {
+    const name = path.basename(projectPath, path.extname(projectPath));
+    let schdocPaths = await readProjectSchDocs(files, projectPath);
+
+    if (schdocPaths.length === 0) {
+      const projectDir = path.dirname(projectPath);
+      schdocPaths = fallbackProjectSchDocs(projectDir, schdocs);
+    }
+
+    for (const s of schdocPaths) {
+      claimedSchDocs.add(s);
+    }
+
+    const design: AltiumDiscoveredDesign = {
+      name,
+      format: "altium",
+      sourcePath: projectPath,
+      schdocPaths,
+    };
+
+    if (schdocPaths.length === 0) {
+      design.error = `No schematic documents found for project '${name}'.`;
+    }
+
+    designs.push(design);
+  }
+
+  // Create entries for orphaned SchDoc files not claimed by any project
+  for (const schdocPath of schdocs) {
+    if (claimedSchDocs.has(schdocPath)) continue;
+
+    designs.push({
+      name: path.basename(schdocPath, path.extname(schdocPath)),
+      format: "altium",
+      sourcePath: schdocPath,
+      schdocPaths: [schdocPath],
+      error:
+        "Standalone schematic (no .PrjPcb project file found). Multi-sheet designs may be incomplete.",
+    });
+  }
+
+  return designs;
+};
+
+/**
+ * Find SchDoc files for a specific Altium project file.
+ */
+export const findAltiumSchDocs = async (
+  projectPath: string,
+  files: FileReader = nodeFileReader
+): Promise<string[]> => {
+  const schdocPaths = await readProjectSchDocs(files, projectPath);
+
+  if (schdocPaths.length === 0) {
+    // Fallback: scan project directory
+    const projectDir = path.dirname(projectPath);
+    const { schdocs } = await walkForAltiumFiles(files, projectDir);
+    return fallbackProjectSchDocs(projectDir, schdocs);
+  }
+
+  return schdocPaths;
+};
+
+/**
+ * Check if a file path is an Altium project file.
+ */
+export const isAltiumFile = (filePath: string): boolean => {
+  const ext = path.extname(filePath).toLowerCase();
+  return ALTIUM_EXTENSIONS.includes(ext as (typeof ALTIUM_EXTENSIONS)[number]);
+};
+
+/** Altium file extensions */
+export { ALTIUM_EXTENSIONS };

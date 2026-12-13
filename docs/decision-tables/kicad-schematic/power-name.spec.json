@@ -1,0 +1,23 @@
+{
+  "name": "power-name",
+  "assumes": [
+    "a power symbol's power_in pin, global or local",
+    "format: the file's (version) against 20230221, the schematic format from which KiCad names a power symbol's net after its Value in every case",
+    "pin: whether the library draws the power pin hidden"
+  ],
+  "dimensions": {
+    "format": [
+      "before_20230221",
+      "from_20230221"
+    ],
+    "pin": [
+      "hidden",
+      "shown"
+    ],
+    "value": [
+      "set",
+      "empty",
+      "tilde"
+    ]
+  }
+}

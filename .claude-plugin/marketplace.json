@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "universal-netlist",
+  "description": "A plugin for AI agents that reads schematics and PCB layouts from all major EDA vendors, through its MCP server, with a skill for its command line where MCP is unavailable. Needs the universal-netlist binary on PATH.",
+  "owner": {
+    "name": "Valentino Zegna",
+    "url": "https://github.com/IntelligentElectron"
+  },
+  "plugins": [
+    {
+      "name": "universal-netlist",
+      "description": "A plugin for AI agents that reads schematics and PCB layouts from all major EDA vendors, through its MCP server, with a skill for its command line where MCP is unavailable. Needs the universal-netlist binary on PATH.",
+      "source": "./plugins/universal-netlist",
+      "category": "development"
+    }
+  ]
+}

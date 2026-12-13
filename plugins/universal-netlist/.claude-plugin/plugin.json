@@ -1,0 +1,20 @@
+{
+  "name": "universal-netlist",
+  "description": "A plugin for AI agents that reads schematics and PCB layouts from all major EDA vendors, through its MCP server, with a skill for its command line where MCP is unavailable. Needs the universal-netlist binary on PATH.",
+  "author": {
+    "name": "Valentino Zegna",
+    "url": "https://github.com/IntelligentElectron"
+  },
+  "homepage": "https://github.com/IntelligentElectron/universal-netlist",
+  "repository": "https://github.com/IntelligentElectron/universal-netlist",
+  "license": "Apache-2.0",
+  "keywords": [
+    "eda",
+    "netlist",
+    "schematic",
+    "kicad",
+    "altium",
+    "cadence",
+    "orcad"
+  ]
+}

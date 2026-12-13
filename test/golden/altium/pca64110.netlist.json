@@ -1,0 +1,40 @@
+{
+  "universalNetlistSchemaVersion": 4,
+  "metadata": {
+    "generatedAt": "2026-11-21T21:40:46.331Z",
+    "netlistHash": "sha256:2018348cd62c1817888bbed61645f0a991eabccaf3cb6a585aa6df360e869be7",
+    "origin": {
+      "type": "vendor",
+      "source": {
+        "vendor": "Altium",
+        "fileType": ".prjpcb"
+      }
+    }
+  },
+  "nets": {
+    "ANT": {
+      "A1": [
+        "1",
+        "2"
+      ]
+    }
+  },
+  "components": {
+    "A1": {
+      "pins": {
+        "1": {
+          "net": "ANT",
+          "type": "passive"
+        },
+        "2": {
+          "net": "ANT",
+          "type": "passive"
+        }
+      },
+      "mpn": "N.A.",
+      "manufacturer": "N.A.",
+      "description": "NFC Antenna Listener-6",
+      "value": "NFC_ANT_Listener-6"
+    }
+  }
+}

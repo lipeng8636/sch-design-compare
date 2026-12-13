@@ -1,0 +1,51 @@
+{
+  "name": "section-pin-map",
+  "rules": [
+    {
+      "when": {
+        "unit_suffix": [
+          "yes"
+        ]
+      },
+      "outcome": "the section its suffix names",
+      "next": "",
+      "cells": 27
+    },
+    {
+      "when": {
+        "unit_suffix": [
+          "unmapped",
+          "no"
+        ],
+        "section_index": [
+          "in-range"
+        ],
+        "sections_listed_under": [
+          "source",
+          "stripped"
+        ]
+      },
+      "outcome": "the section at its index",
+      "next": "",
+      "cells": 12
+    },
+    {
+      "when": {
+        "unit_suffix": [
+          "no"
+        ],
+        "a_map_under": [
+          "source",
+          "stripped"
+        ]
+      },
+      "outcome": "section A",
+      "next": "",
+      "cells": 14
+    }
+  ],
+  "default": {
+    "outcome": "no map",
+    "next": ""
+  }
+}

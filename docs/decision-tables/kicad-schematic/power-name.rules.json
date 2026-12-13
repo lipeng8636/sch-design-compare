@@ -1,0 +1,35 @@
+{
+  "name": "power-name",
+  "rules": [
+    {
+      "when": {
+        "pin": [
+          "shown"
+        ],
+        "value": [
+          "set"
+        ]
+      },
+      "outcome": "value",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "format": [
+          "from_20230221"
+        ],
+        "value": [
+          "set"
+        ]
+      },
+      "outcome": "value",
+      "next": "",
+      "cells": 1
+    }
+  ],
+  "default": {
+    "outcome": "power pin name",
+    "next": ""
+  }
+}

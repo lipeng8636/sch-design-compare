@@ -1,0 +1,16 @@
+{
+  "name": "universal-netlist",
+  "owner": {
+    "name": "Valentino Zegna"
+  },
+  "metadata": {
+    "description": "A plugin for AI agents that reads schematics and PCB layouts from all major EDA vendors, through its MCP server, with a skill for its command line where MCP is unavailable. Needs the universal-netlist binary on PATH."
+  },
+  "plugins": [
+    {
+      "name": "universal-netlist",
+      "source": "plugins/universal-netlist",
+      "description": "A plugin for AI agents that reads schematics and PCB layouts from all major EDA vendors, through its MCP server, with a skill for its command line where MCP is unavailable. Needs the universal-netlist binary on PATH."
+    }
+  ]
+}

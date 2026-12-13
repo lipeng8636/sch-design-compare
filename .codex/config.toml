@@ -1,0 +1,10 @@
+[mcp_servers.universal-netlist]
+command = "npx"
+args = ["tsx", "src/index.ts"]
+
+[marketplaces.decision-tables]
+source_type = "git"
+source = "https://github.com/valentinozegna/decision-tables.git"
+
+[plugins."decision-tables@decision-tables"]
+enabled = true

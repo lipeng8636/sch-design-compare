@@ -1,0 +1,83 @@
+{
+  "name": "positional",
+  "rules": [
+    {
+      "when": {
+        "tool_schematic": [
+          "no_schematic"
+        ]
+      },
+      "outcome": "usage: takes only flags",
+      "next": "",
+      "cells": 2
+    },
+    {
+      "when": {
+        "position": [
+          "first"
+        ],
+        "tool_schematic": [
+          "takes_board"
+        ],
+        "schematic_flag": [
+          "absent"
+        ]
+      },
+      "outcome": "board",
+      "next": "",
+      "cells": 1
+    },
+    {
+      "when": {
+        "position": [
+          "first"
+        ],
+        "tool_schematic": [
+          "takes_board"
+        ],
+        "schematic_flag": [
+          "present"
+        ]
+      },
+      "outcome": "usage: board given twice",
+      "next": "",
+      "cells": 1
+    },
+    {
+      "when": {
+        "position": [
+          "first"
+        ],
+        "tool_schematic": [
+          "takes_schematic"
+        ],
+        "schematic_flag": [
+          "absent"
+        ]
+      },
+      "outcome": "schematic",
+      "next": "",
+      "cells": 1
+    },
+    {
+      "when": {
+        "position": [
+          "first"
+        ],
+        "tool_schematic": [
+          "takes_schematic"
+        ],
+        "schematic_flag": [
+          "present"
+        ]
+      },
+      "outcome": "usage: schematic given twice",
+      "next": "",
+      "cells": 1
+    }
+  ],
+  "default": {
+    "outcome": "usage: unexpected argument",
+    "next": ""
+  }
+}
